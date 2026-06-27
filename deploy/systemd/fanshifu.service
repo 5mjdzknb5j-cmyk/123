@@ -1,0 +1,21 @@
+[Unit]
+Description=Fanshifu Docker Compose stack
+Documentation=file:/opt/fanshifu/生产部署指令_给朋友.md
+Requires=docker.service
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+WorkingDirectory=/opt/fanshifu
+EnvironmentFile=/opt/fanshifu/.env
+ExecStartPre=/usr/bin/docker compose -f /opt/fanshifu/docker-compose.yml config --quiet
+ExecStart=/usr/bin/docker compose -f /opt/fanshifu/docker-compose.yml up -d --remove-orphans
+ExecStartPost=/bin/bash -lc 'for i in {1..30}; do curl -fsS http://127.0.0.1:3008/api/health >/dev/null && exit 0; sleep 2; done; docker compose -f /opt/fanshifu/docker-compose.yml logs --tail=80; exit 1'
+ExecStop=/usr/bin/docker compose -f /opt/fanshifu/docker-compose.yml down
+TimeoutStartSec=180
+TimeoutStopSec=60
+
+[Install]
+WantedBy=multi-user.target

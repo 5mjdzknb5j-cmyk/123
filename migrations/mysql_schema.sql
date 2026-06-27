@@ -1,0 +1,154 @@
+-- 饭师傅小饭桌 — MySQL Schema
+-- 从 SQLite/D1 迁移而来
+
+CREATE TABLE IF NOT EXISTS plans (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  code VARCHAR(50) UNIQUE NOT NULL,
+  name VARCHAR(100) NOT NULL,
+  subtitle VARCHAR(200),
+  price DECIMAL(10,2) NOT NULL,
+  original_price DECIMAL(10,2),
+  per_meal_price DECIMAL(10,2),
+  weeks INT NOT NULL DEFAULT 1,
+  days_per_week INT NOT NULL DEFAULT 5,
+  dishes_per_day INT NOT NULL DEFAULT 2,
+  rice_per_day INT NOT NULL DEFAULT 2,
+  description TEXT,
+  accent_color VARCHAR(20) DEFAULT 'blue',
+  is_active TINYINT(1) DEFAULT 1,
+  sort_order INT DEFAULT 0,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS plan_features (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  plan_id INT NOT NULL,
+  icon VARCHAR(100),
+  content VARCHAR(500) NOT NULL,
+  sort_order INT DEFAULT 0,
+  is_active TINYINT(1) DEFAULT 1,
+  FOREIGN KEY (plan_id) REFERENCES plans(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS cycles (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(200) NOT NULL,
+  plan_code VARCHAR(50) NOT NULL,
+  start_date VARCHAR(10) NOT NULL,
+  end_date VARCHAR(10) NOT NULL,
+  cutoff_at DATETIME,
+  capacity INT DEFAULT 50,
+  ordered_count INT DEFAULT 0,
+  is_open TINYINT(1) DEFAULT 1,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS menus (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  week_start VARCHAR(10) NOT NULL,
+  day_index INT NOT NULL,
+  dish1 VARCHAR(200) NOT NULL,
+  dish2 VARCHAR(200) NOT NULL,
+  staple VARCHAR(100) DEFAULT '米饭 ×2',
+  drink VARCHAR(100) DEFAULT '水 / 饮品 / 汤',
+  side VARCHAR(200),
+  note TEXT,
+  is_published TINYINT(1) DEFAULT 1,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+  UNIQUE KEY uk_week_day (week_start, day_index)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS orders (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  order_no VARCHAR(50) UNIQUE NOT NULL,
+  plan_code VARCHAR(50) NOT NULL,
+  plan_name VARCHAR(100) NOT NULL,
+  cycle_id INT,
+  cycle_name VARCHAR(200) NOT NULL,
+  cycle_start VARCHAR(10) NOT NULL,
+  cycle_end VARCHAR(10) NOT NULL,
+  amount DECIMAL(10,2) NOT NULL,
+  original_amount DECIMAL(10,2),
+  discount DECIMAL(10,2) DEFAULT 0,
+  customer_name VARCHAR(100) NOT NULL,
+  phone VARCHAR(30) NOT NULL,
+  wechat VARCHAR(100),
+  suburb VARCHAR(100) NOT NULL,
+  address VARCHAR(500) NOT NULL,
+  delivery_note TEXT,
+  placement_image MEDIUMTEXT,
+  pay_method VARCHAR(30) NOT NULL,
+  pay_status VARCHAR(30) DEFAULT 'pending',
+  redeem_code VARCHAR(50),
+  status VARCHAR(30) DEFAULT 'submitted',
+  source VARCHAR(30) DEFAULT 'web',
+  internal_note TEXT,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  INDEX idx_orders_phone (phone),
+  INDEX idx_orders_status (status),
+  INDEX idx_orders_cycle (cycle_start)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS redeem_codes (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  code VARCHAR(50) UNIQUE NOT NULL,
+  type VARCHAR(30) NOT NULL,
+  amount DECIMAL(10,2) DEFAULT 0,
+  applies_to VARCHAR(30) DEFAULT 'all',
+  max_use INT DEFAULT 1,
+  used_count INT DEFAULT 0,
+  bound_phone VARCHAR(30),
+  expires_at DATETIME,
+  note TEXT,
+  is_active TINYINT(1) DEFAULT 1,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+  INDEX idx_redeem_code (code)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS redeem_usages (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  code VARCHAR(50) NOT NULL,
+  order_no VARCHAR(50) NOT NULL,
+  used_at DATETIME DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS users (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  phone VARCHAR(30) UNIQUE NOT NULL,
+  name VARCHAR(100) NOT NULL,
+  wechat VARCHAR(100),
+  suburb VARCHAR(100),
+  address VARCHAR(500),
+  default_note TEXT,
+  default_placement_image MEDIUMTEXT,
+  total_orders INT DEFAULT 0,
+  total_spent DECIMAL(10,2) DEFAULT 0,
+  internal_note TEXT,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS site_content (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  `key` VARCHAR(100) UNIQUE NOT NULL,
+  value TEXT,
+  category VARCHAR(50),
+  updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS delivery_areas (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  suburb VARCHAR(100) NOT NULL,
+  status VARCHAR(30) DEFAULT 'open',
+  sort_order INT DEFAULT 0
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS admins (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  username VARCHAR(50) UNIQUE NOT NULL,
+  password VARCHAR(200) NOT NULL,
+  role VARCHAR(30) DEFAULT 'admin',
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

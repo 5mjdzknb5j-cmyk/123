@@ -1,0 +1,118 @@
+/* =============================================================
+   饭师傅 · 小饭桌 — light product design system
+   ============================================================= */
+
+:root {
+  --brand: #2f80ed;
+  --brand-dark: #1267d8;
+  --brand-light: #6fb0ff;
+  --brand-tint: #eef6ff;
+  --ink: #1d1d1f;
+  --line: #e0e0e0;
+  --paper: #FFFFFF;
+  --wash: #f5f5f7;
+
+  /* Subtle system accents */
+  --c-plan-basic: #2563eb;
+  --c-plan-basic-dark: #1d4ed8;
+  --c-plan-basic-bg: #eff6ff;
+
+  --c-plan-month: #5e6ad2;
+  --c-plan-month-dark: var(--ink);
+
+  --c-kitchen: #59c768;
+  --c-kitchen-bg: #eefaf1;
+
+  --c-fss: #0f766e;
+  --c-fss-bg: #edfafa;
+
+  --c-health: #59c768;
+  --c-health-bg: #eefaf1;
+  --c-warm: #d85f42;
+  --c-warm-bg: #fff1ec;
+
+  --c-delivery: #0a84ff;
+  --c-delivery-bg: #eef6ff;
+
+  --c-cutoff: #ef4444;
+  --c-cutoff-bg: #fef2f2;
+
+  --c-menu: #5e6ad2;
+  --c-menu-bg: #f4f4ff;
+
+  /* Neutral scale */
+  --gray-50: #fafafc;
+  --gray-100: #f5f5f7;
+  --gray-200: #e8e8ed;
+  --gray-300: #d2d2d7;
+  --gray-400: #a1a1a6;
+  --gray-500: #6e6e73;
+  --gray-600: #515154;
+  --gray-700: #333336;
+  --gray-800: #272729;
+  --gray-900: #1d1d1f;
+
+  --text: var(--ink);
+  --text-secondary: #6e6e73;
+  --text-muted: #86868b;
+  --bg: #FFFFFF;
+  --bg-soft: var(--wash);
+
+  /* 字体 */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text',
+               'Helvetica Neue', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei',
+               Inter, system-ui, sans-serif;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --motion-fast: 190ms;
+  --motion: 340ms;
+  --motion-slow: 520ms;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 1px rgba(0, 0, 0, 0.03);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04), 0 10px 24px rgba(0, 102, 204, 0.05);
+  --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.07);
+  --shadow-lg: 0 22px 58px rgba(0, 0, 0, 0.10);
+  --shadow-xl: 0 28px 80px rgba(0, 0, 0, 0.14);
+
+  /* 圆角 */
+  --r-sm: 6px;
+  --r-md: 8px;
+  --r-lg: 8px;
+  --r-xl: 8px;
+  --r-full: 999px;
+
+  /* 导航高度 */
+  --nav-h: 104px;
+
+  /* Backward compatible names */
+  --primary: var(--ink);
+  --primary-hover: #000;
+  --primary-light: #2f3746;
+  --accent: var(--brand);
+  --accent-light: var(--brand-light);
+  --radius-sm: var(--r-sm);
+  --radius-md: var(--r-md);
+  --radius-lg: var(--r-lg);
+  --radius-xl: var(--r-xl);
+  --radius-pill: var(--r-full);
+  --container-max: 1120px;
+  --glass-bg: rgba(255,255,255,0.82);
+  --glass-border: rgba(15,23,42,0.08);
+  --glass-blur: 18px;
+  --section-padding: 64px;
+  --duration-fast: var(--motion-fast);
+  --duration-normal: var(--motion);
+  --duration-slow: var(--motion-slow);
+}
+
+@media (min-width: 820px) {
+  :root { --nav-h: 96px; }
+}
+
+@media (max-width: 520px) {
+  :root { --nav-h: 58px; }
+}

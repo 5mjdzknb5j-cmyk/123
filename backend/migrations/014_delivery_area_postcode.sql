@@ -1,0 +1,2 @@
+ALTER TABLE delivery_areas
+  ADD COLUMN IF NOT EXISTS postcode VARCHAR(20) DEFAULT NULL AFTER suburb;
