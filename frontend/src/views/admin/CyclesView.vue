@@ -200,7 +200,7 @@ onMounted(fetch)
   background: #2563eb;
   color: #fff;
   font-size: 14px;
-  font-weight: 760;
+  font-weight: 620;
   box-shadow: 0 10px 22px rgba(37, 99, 235, 0.16);
 }
 .cycle-rule {
@@ -219,14 +219,14 @@ onMounted(fetch)
   display: block;
   color: #64748b;
   font-size: 12px;
-  font-weight: 750;
+  font-weight: 600;
 }
 .cycle-rule strong {
   display: block;
   margin-top: 4px;
   color: #111827;
   font-size: 15px;
-  font-weight: 900;
+  font-weight: 680;
 }
 .cycle-rule p {
   margin: 0;
@@ -243,7 +243,7 @@ onMounted(fetch)
   padding: 0 10px;
   border-radius: 999px;
   font-size: 12px;
-  font-weight: 900;
+  font-weight: 680;
 }
 .tone-live { background: #eefdf8; color: #0f766e; border: 1px solid #ccfbf1; }
 .tone-standby { background: #eff6ff; color: #2563eb; border: 1px solid #dbeafe; }

@@ -1,94 +1,131 @@
 /* =============================================================
-   饭师傅 · 小饭桌 — light product design system
+   饭师傅 · 小饭桌 — premium light design system
+   Apple / Linear / Stripe-grade tokens. Calm, precise, silky.
    ============================================================= */
 
 :root {
-  --brand: #2f80ed;
-  --brand-dark: #1267d8;
-  --brand-light: #6fb0ff;
-  --brand-tint: #eef6ff;
+  /* ---- Brand ---------------------------------------------------- */
+  --brand: #0071e3;          /* refined Apple-grade blue */
+  --brand-dark: #0058b9;
+  --brand-light: #5ea8ff;
+  --brand-tint: #eef5ff;
+  --brand-tint-strong: #dcebff;
+  --grad-brand: linear-gradient(135deg, #2a93ff 0%, #0071e3 55%, #0062c8 100%);
+  --grad-brand-soft: linear-gradient(135deg, #f3f9ff 0%, #eaf3ff 100%);
+
   --ink: #1d1d1f;
-  --line: #e0e0e0;
-  --paper: #FFFFFF;
+  --line: #e7e8ec;
+  --line-strong: #d9dbe1;
+  --paper: #ffffff;
   --wash: #f5f5f7;
 
-  /* Subtle system accents */
-  --c-plan-basic: #2563eb;
-  --c-plan-basic-dark: #1d4ed8;
-  --c-plan-basic-bg: #eff6ff;
+  /* ---- System accents (kept subtle) ----------------------------- */
+  --c-plan-basic: #0071e3;
+  --c-plan-basic-dark: #0058b9;
+  --c-plan-basic-bg: #eef5ff;
 
-  --c-plan-month: #5e6ad2;
+  --c-plan-month: #5e5ce6;
   --c-plan-month-dark: var(--ink);
 
-  --c-kitchen: #59c768;
-  --c-kitchen-bg: #eefaf1;
+  --c-kitchen: #34c759;
+  --c-kitchen-bg: #ebfbf0;
 
-  --c-fss: #0f766e;
-  --c-fss-bg: #edfafa;
+  --c-fss: #0f9d8f;
+  --c-fss-bg: #e9faf8;
 
-  --c-health: #59c768;
-  --c-health-bg: #eefaf1;
-  --c-warm: #d85f42;
-  --c-warm-bg: #fff1ec;
+  --c-health: #34c759;
+  --c-health-bg: #ebfbf0;
+  --c-warm: #ff7a59;
+  --c-warm-bg: #fff2ec;
 
   --c-delivery: #0a84ff;
-  --c-delivery-bg: #eef6ff;
+  --c-delivery-bg: #eef5ff;
 
-  --c-cutoff: #ef4444;
-  --c-cutoff-bg: #fef2f2;
+  --c-cutoff: #ff453a;
+  --c-cutoff-bg: #fff0ef;
 
-  --c-menu: #5e6ad2;
-  --c-menu-bg: #f4f4ff;
+  --c-menu: #5e5ce6;
+  --c-menu-bg: #f2f2ff;
 
-  /* Neutral scale */
+  --c-success: #34c759;
+  --c-warning: #ff9f0a;
+  --c-danger: #ff453a;
+
+  /* ---- Neutral scale (true, slightly cool Apple grays) ---------- */
   --gray-50: #fafafc;
   --gray-100: #f5f5f7;
-  --gray-200: #e8e8ed;
-  --gray-300: #d2d2d7;
-  --gray-400: #a1a1a6;
-  --gray-500: #6e6e73;
-  --gray-600: #515154;
-  --gray-700: #333336;
-  --gray-800: #272729;
+  --gray-200: #ebebef;
+  --gray-300: #d8d9e0;
+  --gray-400: #a8a9b2;
+  --gray-500: #71717a;
+  --gray-600: #52525b;
+  --gray-700: #3a3a41;
+  --gray-800: #27272b;
   --gray-900: #1d1d1f;
 
   --text: var(--ink);
-  --text-secondary: #6e6e73;
-  --text-muted: #86868b;
-  --bg: #FFFFFF;
+  --text-secondary: #6b6b73;
+  --text-muted: #9a9aa3;
+  --bg: #ffffff;
   --bg-soft: var(--wash);
+  --bg-elevated: #ffffff;
 
-  /* 字体 */
+  /* ---- Type --------------------------------------------------- */
   --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text',
                'Helvetica Neue', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei',
                Inter, system-ui, sans-serif;
+  --font-display: var(--font-sans);
 
-  /* Motion */
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-  --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
-  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
-  --motion-fast: 190ms;
-  --motion: 340ms;
-  --motion-slow: 520ms;
+  /* Weights — calmer, premium hierarchy (no 800/900 walls of text) */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 680;
 
-  /* Shadows */
-  --shadow-xs: 0 1px 1px rgba(0, 0, 0, 0.03);
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04), 0 10px 24px rgba(0, 102, 204, 0.05);
-  --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.07);
-  --shadow-lg: 0 22px 58px rgba(0, 0, 0, 0.10);
-  --shadow-xl: 0 28px 80px rgba(0, 0, 0, 0.14);
+  /* Type scale */
+  --fs-caption: 13px;
+  --fs-sm: 14px;
+  --fs-base: 16px;
+  --fs-md: 18px;
+  --fs-lg: clamp(20px, 1.4vw, 22px);
+  --fs-xl: clamp(24px, 2vw, 28px);
+  --fs-2xl: clamp(30px, 3.4vw, 40px);
+  --fs-3xl: clamp(38px, 5.2vw, 58px);
+  --fs-hero: clamp(42px, 7vw, 76px);
 
-  /* 圆角 */
-  --r-sm: 6px;
-  --r-md: 8px;
-  --r-lg: 8px;
-  --r-xl: 8px;
+  /* ---- Motion — silky, expo-out ------------------------------- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.32, 0.52, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-emphasized: cubic-bezier(0.2, 0, 0, 1);
+  --motion-fast: 180ms;
+  --motion: 320ms;
+  --motion-slow: 560ms;
+
+  /* ---- Shadows — layered, soft, low-opacity ambient ----------- */
+  --shadow-xs: 0 1px 2px rgba(16, 24, 40, 0.04);
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.04), 0 4px 12px rgba(16, 24, 40, 0.05);
+  --shadow-md: 0 2px 4px rgba(16, 24, 40, 0.04), 0 12px 28px rgba(16, 24, 40, 0.08);
+  --shadow-lg: 0 4px 10px rgba(16, 24, 40, 0.05), 0 24px 50px rgba(16, 24, 40, 0.10);
+  --shadow-xl: 0 8px 18px rgba(16, 24, 40, 0.06), 0 40px 80px rgba(16, 24, 40, 0.14);
+  --shadow-brand: 0 10px 30px rgba(0, 113, 227, 0.26);
+  --shadow-brand-sm: 0 6px 18px rgba(0, 113, 227, 0.20);
+
+  /* ---- Radii — iOS-soft, larger surfaces ---------------------- */
+  --r-xs: 8px;
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 18px;
+  --r-xl: 24px;
+  --r-2xl: 30px;
   --r-full: 999px;
+  --r-card-mobile: 22px;
+  --r-sheet-mobile: 26px;
 
-  /* 导航高度 */
-  --nav-h: 104px;
+  /* ---- Nav height --------------------------------------------- */
+  --nav-h: 88px;
 
-  /* Backward compatible names */
+  /* ---- Backward compatible aliases ---------------------------- */
   --primary: var(--ink);
   --primary-hover: #000;
   --primary-light: #2f3746;
@@ -99,20 +136,20 @@
   --radius-lg: var(--r-lg);
   --radius-xl: var(--r-xl);
   --radius-pill: var(--r-full);
-  --container-max: 1120px;
-  --glass-bg: rgba(255,255,255,0.82);
-  --glass-border: rgba(15,23,42,0.08);
-  --glass-blur: 18px;
-  --section-padding: 64px;
+  --container-max: 1160px;
+  --glass-bg: rgba(255, 255, 255, 0.72);
+  --glass-border: rgba(15, 23, 42, 0.07);
+  --glass-blur: 22px;
+  --section-padding: 96px;
   --duration-fast: var(--motion-fast);
   --duration-normal: var(--motion);
   --duration-slow: var(--motion-slow);
 }
 
 @media (min-width: 820px) {
-  :root { --nav-h: 96px; }
+  :root { --nav-h: 84px; }
 }
 
 @media (max-width: 520px) {
-  :root { --nav-h: 58px; }
+  :root { --nav-h: 60px; }
 }

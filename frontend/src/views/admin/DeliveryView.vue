@@ -249,8 +249,8 @@ function printDelivery() {
     h2{margin:0 0 6px;font-size:20px;}p{margin:0 0 14px;color:#6b7280;font-size:12px;}
     table{width:100%;border-collapse:collapse;font-size:12px;}
     th,td{border:1px solid #d8dee8;padding:7px 8px;text-align:left;vertical-align:top;}
-    th{background:#f5f7fb;font-weight:800;}
-    .addr{font-weight:700;line-height:1.45;}
+    th{background:#f5f7fb;font-weight: 640;}
+    .addr{font-weight: 700;line-height:1.45;}
     .note{line-height:1.45;white-space:pre-wrap;}
     img{width:96px;height:96px;object-fit:cover;border-radius:8px;border:1px solid #d8dee8;}
     .no-img{color:#9ca3af;}

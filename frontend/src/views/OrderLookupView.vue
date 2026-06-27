@@ -129,7 +129,7 @@ async function lookup() {
               </div>
               <div class="detail-item">
                 <span class="detail-label">金额</span>
-                <span class="detail-value" style="font-weight:700;">${{ result.order.amount }}</span>
+                <span class="detail-value" style="font-weight: 700;">${{ result.order.amount }}</span>
               </div>
               <div class="detail-item">
                 <span class="detail-label">支付状态</span>

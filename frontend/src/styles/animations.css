@@ -96,17 +96,17 @@
   border-radius: 50%;
   color: #fff;
   font-size: 15px;
-  font-weight: 900;
+  font-weight: 700;
 }
-.app-toast--success .app-toast__icon { background: #34c759; }
-.app-toast--warning .app-toast__icon { background: #ff9f0a; }
+.app-toast--success .app-toast__icon { background: var(--c-success); }
+.app-toast--warning .app-toast__icon { background: var(--c-warning); }
 .app-toast__text {
   min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
   font-size: 15px;
-  font-weight: 800;
+  font-weight: 600;
 }
 
 @media (max-width: 520px) {

@@ -433,7 +433,7 @@ onMounted(() => {
 
 .daily-card:hover {
   transform: translateY(-1px);
-  border-color: rgba(47, 128, 237, 0.28);
+  border-color: rgba(0, 113, 227, 0.28);
   box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
 }
 
@@ -458,7 +458,7 @@ onMounted(() => {
   color: var(--brand);
   font-size: 12px;
   font-style: normal;
-  font-weight: 850;
+  font-weight: 660;
 }
 
 .day-dialog-summary {
@@ -474,7 +474,7 @@ onMounted(() => {
   background: #f5f7fb;
   color: #4b5563;
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 640;
 }
 
 .cycle-text {
@@ -494,7 +494,7 @@ onMounted(() => {
   background: transparent;
   color: var(--brand);
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 640;
   cursor: pointer;
   padding: 2px 0;
 }

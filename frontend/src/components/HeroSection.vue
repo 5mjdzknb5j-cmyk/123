@@ -149,9 +149,9 @@ function highlightSubtitle(text: string) {
   min-height: 100svh;
   padding: var(--nav-h) 0 0;
   background:
-    radial-gradient(circle at 12% 12%, rgba(47,128,237,0.10), transparent 28%),
-    radial-gradient(circle at 86% 18%, rgba(89,199,104,0.07), transparent 24%),
-    linear-gradient(135deg, #f4f9ff 0%, #ffffff 44%, #ffffff 100%);
+    radial-gradient(120% 80% at 8% 0%, rgba(0, 113, 227, 0.10), transparent 46%),
+    radial-gradient(90% 70% at 100% 6%, rgba(94, 92, 230, 0.06), transparent 50%),
+    linear-gradient(180deg, #f6faff 0%, #ffffff 52%, #ffffff 100%);
   display: flex;
   align-items: center;
   border-bottom: 1px solid var(--line);
@@ -172,15 +172,18 @@ function highlightSubtitle(text: string) {
   display: inline-flex;
   align-items: center; gap: 8px;
   align-self: flex-start;
-  padding: 11px 18px;
-  background: rgba(238,246,255,0.9);
-  border: 1px solid rgba(47,128,237,0.22);
+  padding: 9px 16px;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(0, 113, 227, 0.16);
   color: var(--brand);
-  font-size: 16px;
-  font-weight: 900;
+  font-size: 14px;
+  font-weight: 600;
   border-radius: var(--r-full);
   margin-bottom: 22px;
   letter-spacing: 0;
+  backdrop-filter: saturate(180%) blur(12px);
+  -webkit-backdrop-filter: saturate(180%) blur(12px);
+  box-shadow: var(--shadow-xs);
 }
 .live-dot {
   display: inline-flex;
@@ -204,33 +207,38 @@ function highlightSubtitle(text: string) {
 }
 
 .hero-title {
-  font-size: 56px;
-  line-height: 1.02;
-  letter-spacing: 0;
-  font-weight: 700;
-  margin: 0 0 28px;
+  font-size: 58px;
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+  font-weight: 680;
+  margin: 0 0 24px;
   color: var(--text);
 }
 .title-line {
   display: block;
 }
-.title-accent { color: var(--brand); }
+.title-accent {
+  background: var(--grad-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: var(--brand);
+}
 
 .hero-subtitle {
-  font-size: 25px;
-  line-height: 1.75;
+  font-size: 22px;
+  line-height: 1.62;
   color: var(--text-secondary);
-  margin: 0 0 38px;
-  font-weight: 800;
-  max-width: 720px;
+  margin: 0 0 36px;
+  font-weight: 420;
+  max-width: 660px;
 }
 .hero-subtitle strong {
   color: var(--text);
-  font-weight: 950;
-  padding: 0 0.08em;
+  font-weight: 600;
+  padding: 0 0.04em;
   background:
-    linear-gradient(180deg, transparent 62%, rgba(47,128,237,0.16) 0);
-  border-radius: 4px;
+    linear-gradient(180deg, transparent 64%, rgba(0, 113, 227, 0.14) 0);
 }
 
 .hero-cta-row {
@@ -252,9 +260,9 @@ function highlightSubtitle(text: string) {
     align-items: stretch;
     overflow: hidden;
     background:
-      radial-gradient(circle at 12% 16%, rgba(47,128,237,0.12), transparent 32%),
-      radial-gradient(circle at 88% 12%, rgba(89,199,104,0.06), transparent 24%),
-      linear-gradient(145deg, #f3f8ff 0%, #ffffff 52%, #ffffff 100%);
+      radial-gradient(120% 60% at 4% 2%, rgba(0, 113, 227, 0.12), transparent 50%),
+      radial-gradient(100% 50% at 100% 4%, rgba(94, 92, 230, 0.06), transparent 52%),
+      linear-gradient(180deg, #f5faff 0%, #ffffff 56%, #ffffff 100%);
   }
   .hero-inner {
     min-height: calc(100svh - var(--nav-h));
@@ -273,16 +281,15 @@ function highlightSubtitle(text: string) {
   }
   .hero-subtitle {
     font-size: 17px;
-    line-height: 1.58;
+    line-height: 1.56;
     margin-bottom: 24px;
-    font-weight: 760;
+    font-weight: 420;
   }
   .hero-eyebrow {
     flex-wrap: wrap;
-    border-radius: 15px;
-    font-size: 13px;
+    font-size: 12.5px;
     line-height: 1.35;
-    padding: 8px 12px;
+    padding: 7px 13px;
     margin-bottom: 16px;
   }
   .hero-cta-row { gap: 9px; }

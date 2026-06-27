@@ -289,7 +289,7 @@ watch(activeIdx, () => nextTick(updateIndicator))
   position: relative;
   z-index: 2;
   padding: 13px 28px;
-  font-weight: 900;
+  font-weight: 680;
   color: var(--text-secondary);
   border-radius: var(--r-full);
   transition: color var(--motion-fast) var(--ease-out), transform var(--motion-fast) var(--ease-out);
@@ -307,7 +307,7 @@ watch(activeIdx, () => nextTick(updateIndicator))
 .menu-tab small {
   font-size: 13px;
   color: var(--text-tertiary);
-  font-weight: 850;
+  font-weight: 660;
 }
 .menu-tab.active { color: var(--text); }
 .menu-tab.active small { color: var(--brand); }
@@ -356,7 +356,7 @@ watch(activeIdx, () => nextTick(updateIndicator))
   justify-content: space-between;
   gap: 12px;
   font-size: 18px;
-  font-weight: 900;
+  font-weight: 680;
   color: var(--text);
   text-transform: uppercase;
   letter-spacing: 0;
@@ -364,7 +364,7 @@ watch(activeIdx, () => nextTick(updateIndicator))
   border-bottom: 1px solid rgba(219, 224, 233, 0.82);
   margin-bottom: 7px;
 }
-.menu-day-num { color: var(--gray-500); font-size: 20px; font-weight: 900; }
+.menu-day-num { color: var(--gray-500); font-size: 20px; font-weight: 680; }
 .menu-day-title {
   position: relative;
   display: inline-flex;
@@ -382,7 +382,7 @@ watch(activeIdx, () => nextTick(updateIndicator))
 .menu-day-date {
   color: var(--text-tertiary);
   font-size: 13px;
-  font-weight: 850;
+  font-weight: 660;
   letter-spacing: 0.03em;
 }
 .menu-day-dishes { list-style: none; padding: 0; margin: 0; }
@@ -409,7 +409,7 @@ watch(activeIdx, () => nextTick(updateIndicator))
   color: var(--text);
   font-size: 20px;
   line-height: 1.12;
-  font-weight: 920;
+  font-weight: 680;
 }
 .dish-note {
   color: var(--text-tertiary);
@@ -440,7 +440,7 @@ watch(activeIdx, () => nextTick(updateIndicator))
   min-width: 0;
   color: var(--text-secondary);
   font-size: 15px;
-  font-weight: 820;
+  font-weight: 640;
   text-align: right;
 }
 
@@ -451,7 +451,7 @@ watch(activeIdx, () => nextTick(updateIndicator))
   border: 1px solid rgba(251, 113, 133, 0.14);
   border-radius: var(--r-md);
   font-size: 18px;
-  font-weight: 800;
+  font-weight: 640;
   color: var(--text-secondary);
   display: flex; align-items: center; gap: 8px;
 }
@@ -470,12 +470,12 @@ watch(activeIdx, () => nextTick(updateIndicator))
 }
 .menu-empty p {
   margin: 0 0 6px;
-  font-weight: 900;
+  font-weight: 680;
   color: var(--text);
 }
 .menu-empty span {
   font-size: 14px;
-  font-weight: 800;
+  font-weight: 640;
   color: var(--text-tertiary);
 }
 

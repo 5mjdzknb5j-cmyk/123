@@ -69,7 +69,7 @@
 .about-side { display: grid; gap: 14px; }
 
 .about-title span { color: var(--brand); }
-.about-sub { font-weight: 800; }
+.about-sub { font-weight: 640; }
 
 .fulfillment-flow {
   display: grid;
@@ -104,7 +104,7 @@
   padding: 4px 8px;
   border-radius: 999px;
   font-size: 11px;
-  font-weight: 950;
+  font-weight: 680;
   letter-spacing: 0.03em;
   color: #5b6472;
   background: rgba(247, 248, 251, 0.92);
@@ -112,14 +112,14 @@
 .flow-step strong {
   color: var(--text);
   font-size: 17px;
-  font-weight: 950;
+  font-weight: 680;
   line-height: 1.18;
   letter-spacing: 0;
 }
 .flow-step small {
   color: var(--text-secondary);
   font-size: 12px;
-  font-weight: 720;
+  font-weight: 600;
   line-height: 1.45;
 }
 .flow-line {
@@ -163,14 +163,14 @@
 .about-card.large p { color: var(--text-secondary); }
 .about-card h3 {
   font-size: 28px;
-  font-weight: 900;
+  font-weight: 680;
   margin: 0 0 10px;
   letter-spacing: 0;
 }
 .about-card p {
   font-size: 21px;
   line-height: 1.62;
-  font-weight: 800;
+  font-weight: 640;
   color: var(--text-secondary);
   margin: 0;
 }
@@ -211,7 +211,7 @@
   z-index: 1;
   color: #f8fff0;
   font-size: 13px;
-  font-weight: 950;
+  font-weight: 680;
   line-height: 1;
   letter-spacing: 0.04em;
   transform: translateY(-2px);
@@ -236,7 +236,7 @@
     linear-gradient(180deg, rgba(255,255,255,0.96), rgba(247,248,251,0.96));
   color: #2f3746;
   font-size: 21px;
-  font-weight: 950;
+  font-weight: 680;
   box-shadow:
     inset 0 1px 0 rgba(255,255,255,0.9),
     0 10px 24px rgba(15,23,42,0.05);

@@ -800,7 +800,7 @@ async function openStat(card: StatCard) {
   color: #2563eb;
   font-family: "Avenir Next", "SF Pro Text", Inter, system-ui, sans-serif;
   font-size: 11px;
-  font-weight: 760;
+  font-weight: 620;
   letter-spacing: 0.12em;
 }
 
@@ -817,7 +817,7 @@ async function openStat(card: StatCard) {
   margin: 0 0 4px;
   font-size: clamp(22px, 2.6vw, 28px);
   line-height: 1.05;
-  font-weight: 780;
+  font-weight: 620;
   letter-spacing: -0.025em;
 }
 
@@ -871,7 +871,7 @@ async function openStat(card: StatCard) {
 .ops-pill strong {
   color: var(--ops-color);
   font-size: 25px;
-  font-weight: 780;
+  font-weight: 620;
   line-height: 1;
   letter-spacing: -0.04em;
 }
@@ -930,7 +930,7 @@ async function openStat(card: StatCard) {
   color: var(--period-accent);
   font-family: "Avenir Next", "SF Pro Text", Inter, system-ui, sans-serif;
   font-size: 10px;
-  font-weight: 760;
+  font-weight: 620;
   letter-spacing: 0.11em;
   text-transform: uppercase;
 }
@@ -938,7 +938,7 @@ async function openStat(card: StatCard) {
 .period-head strong {
   color: #111827;
   font-size: 18px;
-  font-weight: 820;
+  font-weight: 640;
   letter-spacing: -0.02em;
 }
 
@@ -966,7 +966,7 @@ async function openStat(card: StatCard) {
 .period-revenue strong {
   color: #111827;
   font-size: clamp(30px, 3vw, 42px);
-  font-weight: 830;
+  font-weight: 640;
   line-height: 0.95;
   letter-spacing: -0.055em;
 }
@@ -994,7 +994,7 @@ async function openStat(card: StatCard) {
 
 .period-metrics b {
   color: #111827;
-  font-weight: 820;
+  font-weight: 640;
 }
 
 .stat-grid {
@@ -1085,7 +1085,7 @@ async function openStat(card: StatCard) {
 .stat-value {
   color: #111827;
   font-size: clamp(28px, 3vw, 36px);
-  font-weight: 800;
+  font-weight: 640;
   line-height: 1;
   letter-spacing: -0.04em;
 }
@@ -1093,7 +1093,7 @@ async function openStat(card: StatCard) {
 .stat-label {
   font-size: 13px;
   color: var(--text-secondary);
-  font-weight: 720;
+  font-weight: 600;
   position: relative;
   z-index: 1;
 }
@@ -1208,7 +1208,7 @@ async function openStat(card: StatCard) {
   margin-top: 7px;
   color: var(--text);
   font-size: 25px;
-  font-weight: 780;
+  font-weight: 620;
   line-height: 1;
 }
 
@@ -1246,7 +1246,7 @@ async function openStat(card: StatCard) {
 .insight-head h3 {
   margin: 5px 0 0;
   font-size: 21px;
-  font-weight: 800;
+  font-weight: 640;
   letter-spacing: -0.025em;
 }
 
@@ -1267,7 +1267,7 @@ async function openStat(card: StatCard) {
 
 .card-title {
   font-size: 16px;
-  font-weight: 850;
+  font-weight: 660;
   color: #1D1D1F;
 }
 
@@ -1283,7 +1283,7 @@ async function openStat(card: StatCard) {
   background: var(--gray-50);
   color: var(--text-secondary);
   font-size: 13px;
-  font-weight: 750;
+  font-weight: 600;
 }
 
 .drawer-subhead strong {
@@ -1299,7 +1299,7 @@ async function openStat(card: StatCard) {
 
 .order-cell strong {
   color: var(--text);
-  font-weight: 850;
+  font-weight: 660;
 }
 
 .order-cell span,

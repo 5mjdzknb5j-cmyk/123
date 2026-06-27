@@ -109,6 +109,6 @@ onBeforeUnmount(() => {
   background: rgba(248, 250, 252, 0.66);
   color: var(--text-muted);
   font-size: 13px;
-  font-weight: 750;
+  font-weight: 600;
 }
 </style>

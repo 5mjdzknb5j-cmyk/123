@@ -223,7 +223,7 @@ watch(mobileMenuOpen, (open) => {
     </a>
     <a @click.prevent="goAccount">我的账号</a>
     <a v-if="userStore.isLoggedIn" @click.prevent="logout">退出登录</a>
-    <a @click.prevent="startBooking" style="color: var(--brand); font-weight: 800;">预约 →</a>
+    <a @click.prevent="startBooking" style="color: var(--brand); font-weight: 640;">预约 →</a>
   </div>
 </template>
 
@@ -234,50 +234,50 @@ watch(mobileMenuOpen, (open) => {
   background: transparent;
   border-bottom: none;
   transition: background var(--motion) var(--ease-out);
-  padding: 18px 0;
+  padding: 16px 0;
 }
 .nav-inner {
-  max-width: 1120px; height: 100%; margin: 0 auto; padding: 0 24px;
+  max-width: 1160px; height: 100%; margin: 0 auto; padding: 0 10px 0 20px;
   display: flex; align-items: center; justify-content: space-between; gap: 12px;
-  background: rgba(255,255,255,0.86);
-  backdrop-filter: saturate(180%) blur(24px);
-  -webkit-backdrop-filter: saturate(180%) blur(24px);
-  border: 1px solid rgba(228,231,238,0.86);
-  border-radius: 999px;
-  box-shadow: 0 18px 54px rgba(47, 128, 237, 0.10), 0 2px 8px rgba(11,15,25,0.04);
+  background: rgba(255,255,255,0.72);
+  backdrop-filter: saturate(180%) blur(22px);
+  -webkit-backdrop-filter: saturate(180%) blur(22px);
+  border: 1px solid rgba(255,255,255,0.6);
+  border-radius: var(--r-full);
+  box-shadow: 0 12px 40px rgba(16, 24, 40, 0.08), 0 2px 6px rgba(16, 24, 40, 0.04), inset 0 1px 0 rgba(255,255,255,0.5);
   transform: translateZ(0);
   will-change: transform;
 }
 .nav-brand {
-  display: flex; align-items: center; gap: 8px;
-  font-weight: 900; font-size: 20px; color: var(--text); text-decoration: none;
+  display: flex; align-items: center; gap: 9px;
+  font-weight: 640; font-size: 19px; letter-spacing: -0.01em; color: var(--text); text-decoration: none;
 }
 .nav-logo {
-  width: 32px; height: 32px; border-radius: 8px; object-fit: cover;
+  width: 32px; height: 32px; border-radius: 10px; object-fit: cover;
   background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,0.08);
 }
 .nav-brand-text { display: flex; align-items: baseline; gap: 5px; }
-.nav-sub { font-size: 12px; font-weight: 700; color: var(--text-secondary); }
+.nav-sub { font-size: 12px; font-weight: 500; color: var(--text-secondary); }
 
-.nav-links { display: none; align-items: center; gap: 4px; }
+.nav-links { display: none; align-items: center; gap: 2px; }
 .nav-link {
-  padding: 10px 13px; font-size: 15px; font-weight: 800; color: var(--text-secondary);
+  padding: 9px 13px; font-size: 14.5px; font-weight: 520; color: var(--text-secondary);
   border-radius: var(--r-full); transition: background var(--motion-fast) var(--ease-out), color var(--motion-fast), transform var(--motion-fast) var(--ease-out);
   background: none; border: none; cursor: pointer; white-space: nowrap;
 }
 .nav-link:hover { color: var(--text); background: var(--gray-100); }
 .nav-link:active { transform: scale(0.96); }
-.logout-link { color: #ef4444; }
-.logout-link:hover { color: #dc2626; background: #fff1f2; }
+.logout-link { color: var(--c-danger); }
+.logout-link:hover { color: var(--c-danger); background: #fff1f0; }
 .nav-cta {
-  padding: 12px 22px; background: var(--brand); color: #fff !important;
-  border-radius: var(--r-full); font-size: 16px; font-weight: 900;
-  margin-left: 6px; transition: transform var(--motion-fast) var(--ease-out), background var(--motion-fast);
+  padding: 10px 20px; background: var(--brand); background-image: var(--grad-brand); color: #fff !important;
+  border-radius: var(--r-full); font-size: 15px; font-weight: 600; letter-spacing: 0.01em;
+  margin-left: 8px; transition: transform var(--motion-fast) var(--ease-spring), box-shadow var(--motion) var(--ease-out), filter var(--motion-fast);
   border: none; cursor: pointer;
-  box-shadow: 0 10px 22px rgba(47,128,237,0.26);
+  box-shadow: var(--shadow-brand-sm);
   will-change: transform;
 }
-.nav-cta:hover { background: var(--brand-dark); transform: translateY(-1px); }
+.nav-cta:hover { transform: translateY(-1px); box-shadow: var(--shadow-brand); filter: saturate(1.06); }
 .nav-cta:active { transform: translateY(0) scale(0.96); }
 
 .nav-toggle {
@@ -400,7 +400,7 @@ watch(mobileMenuOpen, (open) => {
   transform: translateY(0);
 }
 .mobile-menu a {
-  display: block; padding: 12px 8px; font-size: 16px; font-weight: 760;
+  display: block; padding: 12px 8px; font-size: 16px; font-weight: 620;
   border-bottom: 1px solid var(--gray-100); color: var(--text);
   cursor: pointer; text-decoration: none;
 }

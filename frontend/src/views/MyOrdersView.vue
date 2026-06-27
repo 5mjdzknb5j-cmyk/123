@@ -408,7 +408,7 @@ function goReservePlans() {
   padding-top: 100px;
   min-height: 80vh;
   background:
-    radial-gradient(circle at 14% 0%, rgba(47,128,237,0.10), transparent 28%),
+    radial-gradient(circle at 14% 0%, rgba(0, 113, 227,0.10), transparent 28%),
     linear-gradient(180deg, #fbfdff 0%, #f6f8fb 100%);
 }
 .container { max-width: 760px; margin: 0 auto; padding: 0 20px 64px; }
@@ -418,23 +418,23 @@ function goReservePlans() {
 }
 .back-home {
   font-size: 13px; color: var(--brand); text-decoration: none; display: inline-flex;
-  align-items: center; gap: 6px; font-weight: 800;
+  align-items: center; gap: 6px; font-weight: 640;
 }
-.brand-mark { font-size: 13px; font-weight: 800; color: var(--text-secondary); }
+.brand-mark { font-size: 13px; font-weight: 640; color: var(--text-secondary); }
 .orders-hero {
   display: flex; justify-content: space-between; align-items: flex-end; gap: 18px;
   padding: 22px; border-radius: 28px; background: rgba(255,255,255,0.86);
   border: 1px solid rgba(228,231,238,0.86); box-shadow: 0 18px 48px rgba(15,23,42,0.07);
   backdrop-filter: blur(18px);
 }
-.orders-hero p { margin: 0 0 5px; color: var(--brand); font-size: 13px; font-weight: 900; }
+.orders-hero p { margin: 0 0 5px; color: var(--brand); font-size: 13px; font-weight: 680; }
 .orders-hero h1 { margin: 0; font-size: 32px; line-height: 1.08; letter-spacing: 0; }
 .orders-hero span { display: block; margin-top: 8px; color: var(--text-secondary); font-size: 14px; line-height: 1.5; font-weight: 700; }
 .hero-action {
   flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; gap: 7px;
   min-height: 42px; padding: 0 16px; border-radius: var(--r-full);
-  background: var(--brand); color: #fff; text-decoration: none; font-weight: 900; font-size: 14px;
-  box-shadow: 0 12px 24px rgba(47,128,237,0.22);
+  background: var(--brand); color: #fff; text-decoration: none; font-weight: 680; font-size: 14px;
+  box-shadow: 0 12px 24px rgba(0, 113, 227,0.22);
   border: 0;
   cursor: pointer;
 }
@@ -447,19 +447,19 @@ function goReservePlans() {
 }
 .quick-stats > button.active {
   background: #fff;
-  border-color: rgba(47,128,237,0.28);
-  box-shadow: 0 14px 34px rgba(47,128,237,0.10);
+  border-color: rgba(0, 113, 227,0.28);
+  box-shadow: 0 14px 34px rgba(0, 113, 227,0.10);
 }
 .quick-stats > button:active { transform: scale(0.985); }
 .quick-stats > button:hover { transform: translateY(-1px); }
 .quick-stats > button.active span { color: var(--brand); }
 .quick-stats > button.active strong { color: var(--brand); }
 .quick-stats > button:focus-visible {
-  outline: 3px solid rgba(47,128,237,0.18);
+  outline: 3px solid rgba(0, 113, 227,0.18);
   outline-offset: 2px;
 }
-.quick-stats span { display: block; color: var(--text-secondary); font-size: 12px; font-weight: 850; }
-.quick-stats strong { display: block; margin-top: 5px; color: var(--text); font-size: 23px; font-weight: 950; }
+.quick-stats span { display: block; color: var(--text-secondary); font-size: 12px; font-weight: 660; }
+.quick-stats strong { display: block; margin-top: 5px; color: var(--text); font-size: 23px; font-weight: 680; }
 .customer-panel {
   background: rgba(255,255,255,0.72);
   border: 1px solid rgba(228,231,238,0.86);
@@ -473,7 +473,7 @@ function goReservePlans() {
   margin-bottom: 14px;
 }
 .panel-heading p {
-  margin: 0 0 4px; color: var(--brand); font-size: 11px; font-weight: 900;
+  margin: 0 0 4px; color: var(--brand); font-size: 11px; font-weight: 680;
   text-transform: uppercase; letter-spacing: 0.08em;
 }
 .panel-heading h2 { margin: 0; color: var(--text); font-size: 21px; letter-spacing: 0; }
@@ -482,19 +482,19 @@ function goReservePlans() {
 .inline-action {
   display: inline-flex; align-items: center; justify-content: center; min-height: 34px;
   border-radius: var(--r-full); padding: 0 12px; background: #f8fbff;
-  border: 1px solid rgba(47,128,237,0.16); color: var(--brand);
-  font-size: 13px; font-weight: 900; text-decoration: none;
+  border: 1px solid rgba(0, 113, 227,0.16); color: var(--brand);
+  font-size: 13px; font-weight: 680; text-decoration: none;
 }
-.loading { text-align: center; padding: 60px 0; color: var(--text-tertiary); font-weight: 800; }
+.loading { text-align: center; padding: 60px 0; color: var(--text-tertiary); font-weight: 640; }
 .empty {
   text-align: center; padding: 70px 20px; color: var(--text-secondary);
   background: #fff; border: 1px solid var(--line); border-radius: 28px;
 }
 .empty i { font-size: 42px; margin-bottom: 14px; color: var(--gray-300); }
-.empty p { margin-bottom: 16px; font-weight: 800; }
+.empty p { margin-bottom: 16px; font-weight: 640; }
 .link-btn {
   display: inline-flex; padding: 11px 22px; background: var(--brand); color: #fff;
-  border-radius: var(--r-full); text-decoration: none; font-weight: 900; font-size: 14px;
+  border-radius: var(--r-full); text-decoration: none; font-weight: 680; font-size: 14px;
 }
 .address-book,
 .address-empty {
@@ -502,10 +502,10 @@ function goReservePlans() {
   background: rgba(255,255,255,0.86); padding: 16px; box-shadow: 0 10px 26px rgba(15,23,42,0.045);
 }
 .section-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 11px; }
-.section-head strong { color: var(--text); font-size: 16px; font-weight: 900; }
+.section-head strong { color: var(--text); font-size: 16px; font-weight: 680; }
 .section-head small { display: block; margin-top: 3px; color: var(--text-secondary); font-size: 12px; font-weight: 700; }
 .section-head a,
-.address-empty a { color: var(--brand); font-size: 13px; font-weight: 900; text-decoration: none; }
+.address-empty a { color: var(--brand); font-size: 13px; font-weight: 680; text-decoration: none; }
 .address-list { display: grid; gap: 9px; }
 .address-chip {
   display: grid; gap: 5px; border-radius: 18px; background: var(--gray-50); padding: 12px 13px;
@@ -513,7 +513,7 @@ function goReservePlans() {
 }
 .address-chip span {
   display: inline-flex; align-items: center; gap: 6px; color: var(--brand);
-  font-size: 12px; font-weight: 900;
+  font-size: 12px; font-weight: 680;
 }
 .address-chip strong { color: var(--text); font-size: 13px; line-height: 1.45; }
 .address-chip small,
@@ -521,11 +521,11 @@ function goReservePlans() {
 .default-address {
   display: grid; gap: 5px; margin-bottom: 12px;
   padding: 14px; border-radius: 20px; background: #f8fbff;
-  border: 1px solid rgba(47,128,237,0.14);
+  border: 1px solid rgba(0, 113, 227,0.14);
 }
-.default-address span { color: var(--brand); font-size: 12px; font-weight: 900; }
+.default-address span { color: var(--brand); font-size: 12px; font-weight: 680; }
 .default-address strong { color: var(--text); font-size: 14px; line-height: 1.45; }
-.default-address small { color: var(--text-secondary); font-size: 12px; font-weight: 750; }
+.default-address small { color: var(--text-secondary); font-size: 12px; font-weight: 600; }
 .order-list { display: flex; flex-direction: column; gap: 16px; }
 .order-card {
   background: rgba(255,255,255,0.92); border-radius: 26px; padding: 18px;
@@ -533,7 +533,7 @@ function goReservePlans() {
 }
 .order-card.history { opacity: 0.86; }
 .history-orders { display: flex; flex-direction: column; gap: 12px; }
-.history-orders summary { cursor: pointer; color: var(--text-secondary); font-size: 13px; font-weight: 900; margin: 4px 0 12px; }
+.history-orders summary { cursor: pointer; color: var(--text-secondary); font-size: 13px; font-weight: 680; margin: 4px 0 12px; }
 .delivery-panel-list { display: grid; gap: 10px; }
 .delivery-item {
   display: grid; grid-template-columns: 88px 1fr; gap: 12px;
@@ -544,13 +544,13 @@ function goReservePlans() {
   display: grid; place-items: center; align-content: center; gap: 3px;
   border-radius: 18px; background: var(--gray-50); min-height: 78px;
 }
-.delivery-date strong { color: var(--text); font-size: 18px; font-weight: 950; }
-.delivery-date span { color: var(--text-secondary); font-size: 11px; font-weight: 800; }
+.delivery-date strong { color: var(--text); font-size: 18px; font-weight: 680; }
+.delivery-date span { color: var(--text-secondary); font-size: 11px; font-weight: 640; }
 .delivery-info { min-width: 0; display: grid; gap: 6px; align-content: center; }
-.delivery-info b { color: var(--text); font-size: 15px; font-weight: 900; }
-.delivery-info span { color: var(--text-secondary); font-size: 12px; line-height: 1.45; font-weight: 750; }
+.delivery-info b { color: var(--text); font-size: 15px; font-weight: 680; }
+.delivery-info span { color: var(--text-secondary); font-size: 12px; line-height: 1.45; font-weight: 600; }
 .delivery-info button {
-  justify-self: start; color: var(--brand); font-size: 12px; font-weight: 900;
+  justify-self: start; color: var(--brand); font-size: 12px; font-weight: 680;
   border-radius: var(--r-full); padding: 7px 10px; background: #f8fbff;
 }
 .coupon-panel { display: grid; gap: 12px; }
@@ -563,41 +563,41 @@ function goReservePlans() {
 .coupon-intro div,
 .coupon-card { min-width: 0; }
 .coupon-intro span,
-.coupon-card span { display: block; color: var(--brand); font-size: 12px; font-weight: 900; }
+.coupon-card span { display: block; color: var(--brand); font-size: 12px; font-weight: 680; }
 .coupon-intro strong,
-.coupon-card strong { display: block; margin-top: 4px; color: var(--text); font-size: 17px; font-weight: 950; }
+.coupon-card strong { display: block; margin-top: 4px; color: var(--text); font-size: 17px; font-weight: 680; }
 .coupon-intro small,
-.coupon-card small { display: block; margin-top: 4px; color: var(--text-secondary); font-size: 12px; line-height: 1.45; font-weight: 750; }
+.coupon-card small { display: block; margin-top: 4px; color: var(--text-secondary); font-size: 12px; line-height: 1.45; font-weight: 600; }
 .coupon-intro a,
 .coupon-card button {
   flex: 0 0 auto; border-radius: var(--r-full); background: var(--brand); color: #fff;
   min-height: 38px; padding: 0 14px; display: inline-flex; align-items: center;
-  font-size: 13px; font-weight: 900; text-decoration: none;
+  font-size: 13px; font-weight: 680; text-decoration: none;
 }
 .coupon-list { display: grid; gap: 10px; }
 .coupon-card { align-items: flex-start; flex-direction: column; }
-.coupon-card button { margin-top: 6px; background: #f8fbff; color: var(--brand); border: 1px solid rgba(47,128,237,0.16); }
+.coupon-card button { margin-top: 6px; background: #f8fbff; color: var(--brand); border: 1px solid rgba(0, 113, 227,0.16); }
 .order-header { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; }
 .order-no-btn {
   min-width: 0; display: inline-flex; align-items: center; gap: 8px;
-  padding: 8px 10px; border: 1px solid rgba(47,128,237,0.14);
+  padding: 8px 10px; border: 1px solid rgba(0, 113, 227,0.14);
   border-radius: var(--r-full); background: #f8fbff; color: var(--brand);
   cursor: pointer; transition: transform var(--motion-fast) var(--ease-out), background var(--motion-fast), border-color var(--motion-fast);
 }
-.order-no-btn:hover { background: #fff; border-color: rgba(47,128,237,0.28); }
+.order-no-btn:hover { background: #fff; border-color: rgba(0, 113, 227,0.28); }
 .order-no-btn:active { transform: scale(0.97); }
-.order-no-btn span { font-size: 11px; font-weight: 850; color: var(--text-secondary); }
-.order-no-btn strong { font-size: 13px; font-weight: 950; color: var(--brand); letter-spacing: 0; }
+.order-no-btn span { font-size: 11px; font-weight: 660; color: var(--text-secondary); }
+.order-no-btn strong { font-size: 13px; font-weight: 680; color: var(--brand); letter-spacing: 0; }
 .order-no-btn em {
   font-style: normal;
   font-size: 12px;
-  font-weight: 900;
+  font-weight: 680;
   color: var(--brand);
 }
 .order-no-btn i { font-size: 13px; }
 .status-pill {
   flex: 0 0 auto; min-height: 30px; display: inline-flex; align-items: center; padding: 0 11px;
-  border-radius: var(--r-full); font-size: 12px; font-weight: 900;
+  border-radius: var(--r-full); font-size: 12px; font-weight: 680;
 }
 .tone-success { background: #ecfdf5; color: #16845b; border: 1px solid #ccefdc; }
 .tone-warning { background: #fff8e7; color: #b8872d; border: 1px solid #f3ddb0; }
@@ -606,8 +606,8 @@ function goReservePlans() {
 .tone-refund { background: #fff1f2; color: #e11d48; border: 1px solid #ffd2da; }
 .tone-info { background: #eef6ff; color: #2563eb; border: 1px solid #d7e8ff; }
 .order-title { margin-bottom: 14px; }
-.order-title h2 { margin: 0; font-size: 21px; font-weight: 950; letter-spacing: 0; }
-.order-title p { margin: 5px 0 0; color: var(--text-secondary); font-size: 13px; font-weight: 750; }
+.order-title h2 { margin: 0; font-size: 21px; font-weight: 680; letter-spacing: 0; }
+.order-title p { margin: 5px 0 0; color: var(--text-secondary); font-size: 13px; font-weight: 600; }
 .order-body {
   display: flex; flex-direction: column; gap: 0;
   border: 1px solid rgba(228,231,238,0.86); border-radius: 18px; overflow: hidden; background: #fff;
@@ -618,27 +618,27 @@ function goReservePlans() {
   border-bottom: 1px solid rgba(228,231,238,0.64);
 }
 .info-row:last-child { border-bottom: none; }
-.info-row span:last-child { text-align: right; max-width: 70%; color: var(--text); font-weight: 800; line-height: 1.45; }
-.info-row .label { color: var(--text-secondary); font-weight: 800; }
-.amount { font-weight: 950 !important; color: var(--brand) !important; }
+.info-row span:last-child { text-align: right; max-width: 70%; color: var(--text); font-weight: 640; line-height: 1.45; }
+.info-row .label { color: var(--text-secondary); font-weight: 640; }
+.amount { font-weight: 680 !important; color: var(--brand) !important; }
 .pause-info span:last-child { color: #b45309 !important; }
 .delivery-days { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
 .day-pill {
   padding: 7px 10px; border-radius: var(--r-full); background: var(--gray-50);
-  color: var(--text-secondary); font-size: 12px; font-weight: 850;
+  color: var(--text-secondary); font-size: 12px; font-weight: 660;
 }
 .day-pill.delivered { background: rgba(34,197,94,0.12); color: #15803d; }
 .day-pill.paused { background: rgba(245,158,11,0.12); color: #b45309; }
 .day-pill.exception { background: rgba(239,68,68,0.12); color: #b91c1c; }
 .service-note {
   margin: 14px 0 0; padding: 12px; border-radius: 18px;
-  background: #f8fbff; border: 1px solid rgba(47,128,237,0.14);
-  color: var(--text-secondary); font-size: 12px; line-height: 1.6; font-weight: 750;
+  background: #f8fbff; border: 1px solid rgba(0, 113, 227,0.14);
+  color: var(--text-secondary); font-size: 12px; line-height: 1.6; font-weight: 600;
   display: flex; justify-content: space-between; gap: 12px; align-items: center;
 }
 .service-note button {
   flex: 0 0 auto; border: none; background: var(--brand); color: #fff;
-  border-radius: var(--r-full); padding: 8px 11px; font-size: 12px; font-weight: 900; cursor: pointer;
+  border-radius: var(--r-full); padding: 8px 11px; font-size: 12px; font-weight: 680; cursor: pointer;
 }
 .service-note.muted { background: var(--gray-50); border-color: var(--line); display: block; }
 .order-footer { margin-top: 12px; font-size: 12px; color: var(--text-tertiary); text-align: right; font-weight: 700; }

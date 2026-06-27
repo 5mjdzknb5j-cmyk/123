@@ -170,7 +170,7 @@ function goReservePlans() {
   min-height: 80vh;
   padding-top: 100px;
   background:
-    radial-gradient(circle at 18% 0%, rgba(47,128,237,0.10), transparent 28%),
+    radial-gradient(circle at 18% 0%, rgba(0, 113, 227,0.10), transparent 28%),
     linear-gradient(180deg, #fbfdff 0%, #f6f8fb 100%);
 }
 .container { max-width: 760px; margin: 0 auto; padding: 0 20px 64px; }
@@ -180,9 +180,9 @@ function goReservePlans() {
 }
 .back-home {
   font-size: 13px; color: var(--brand); text-decoration: none; display: inline-flex;
-  align-items: center; gap: 6px; font-weight: 800;
+  align-items: center; gap: 6px; font-weight: 640;
 }
-.brand-mark { font-size: 13px; font-weight: 800; color: var(--text-secondary); }
+.brand-mark { font-size: 13px; font-weight: 640; color: var(--text-secondary); }
 .benefit-hero,
 .redeem-checker,
 .coupon-summary,
@@ -198,7 +198,7 @@ function goReservePlans() {
   border-radius: 28px; padding: 22px; margin-bottom: 14px;
 }
 .benefit-hero p {
-  margin: 0 0 5px; color: var(--brand); font-size: 13px; font-weight: 900;
+  margin: 0 0 5px; color: var(--brand); font-size: 13px; font-weight: 680;
   text-transform: uppercase; letter-spacing: 0.08em;
 }
 .benefit-hero h1 { margin: 0; color: var(--text); font-size: 34px; letter-spacing: 0; }
@@ -210,32 +210,32 @@ function goReservePlans() {
   flex: 0 0 auto; min-height: 42px; border-radius: var(--r-full);
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   padding: 0 16px; background: var(--brand); color: #fff;
-  font-size: 14px; font-weight: 900; text-decoration: none;
+  font-size: 14px; font-weight: 680; text-decoration: none;
   border: 0; cursor: pointer; font-family: inherit;
 }
 .redeem-checker { border-radius: 24px; padding: 16px; margin-bottom: 12px; }
 .checker-copy { display: grid; gap: 4px; margin-bottom: 12px; }
-.checker-copy strong { color: var(--text); font-size: 17px; font-weight: 950; }
-.checker-copy small { color: var(--text-secondary); font-size: 12px; line-height: 1.5; font-weight: 750; }
+.checker-copy strong { color: var(--text); font-size: 17px; font-weight: 680; }
+.checker-copy small { color: var(--text-secondary); font-size: 12px; line-height: 1.5; font-weight: 600; }
 .checker-row { display: flex; gap: 8px; }
 .checker-row input {
   min-width: 0; flex: 1; height: 46px; border-radius: var(--r-full);
   border: 1px solid rgba(228,231,238,0.95); background: #fff;
-  padding: 0 15px; color: var(--text); font-size: 15px; font-weight: 800;
+  padding: 0 15px; color: var(--text); font-size: 15px; font-weight: 640;
   text-transform: uppercase;
 }
 .checker-row button:disabled { opacity: 0.62; cursor: default; }
 .check-result {
   margin-top: 10px; min-height: 38px; border-radius: 18px; padding: 9px 12px;
-  display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 850;
+  display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 660;
 }
 .check-result.ok { background: #ecfdf5; color: #16845b; }
 .check-result.error { background: #fff1f2; color: #e11d48; }
 .coupon-summary { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; border-radius: 24px; padding: 12px; margin-bottom: 12px; }
 .coupon-summary div { padding: 12px; border-radius: 18px; background: #f8fbff; }
-.coupon-summary span { display: block; color: var(--text-secondary); font-size: 12px; font-weight: 850; }
-.coupon-summary strong { display: block; margin-top: 4px; color: var(--brand); font-size: 24px; font-weight: 950; }
-.loading { text-align: center; padding: 60px 0; color: var(--text-tertiary); font-weight: 800; }
+.coupon-summary span { display: block; color: var(--text-secondary); font-size: 12px; font-weight: 660; }
+.coupon-summary strong { display: block; margin-top: 4px; color: var(--brand); font-size: 24px; font-weight: 680; }
+.loading { text-align: center; padding: 60px 0; color: var(--text-tertiary); font-weight: 640; }
 .coupon-list { display: grid; gap: 12px; }
 .coupon-card {
   border-radius: 24px; padding: 16px; display: flex; align-items: center; justify-content: space-between; gap: 14px;
@@ -279,12 +279,12 @@ function goReservePlans() {
 }
 .coupon-value span {
   font-size: 18px;
-  font-weight: 950;
+  font-weight: 680;
   line-height: 1;
 }
 .coupon-value strong {
   font-size: 31px;
-  font-weight: 950;
+  font-weight: 680;
   line-height: 1;
   letter-spacing: 0;
 }
@@ -293,13 +293,13 @@ function goReservePlans() {
   flex: 1;
   padding: 18px 0;
 }
-.coupon-main span { display: block; color: var(--brand); font-size: 12px; font-weight: 900; }
+.coupon-main span { display: block; color: var(--brand); font-size: 12px; font-weight: 680; }
 .coupon-main h2 { margin: 4px 0 4px; color: var(--text); font-size: 22px; letter-spacing: 0; }
 .coupon-main p,
-.coupon-main small { display: block; margin: 0; color: var(--text-secondary); font-size: 12px; font-weight: 750; line-height: 1.5; }
+.coupon-main small { display: block; margin: 0; color: var(--text-secondary); font-size: 12px; font-weight: 600; line-height: 1.5; }
 .coupon-card button {
   margin-right: 16px;
-  background: #f8fbff; color: var(--brand); border: 1px solid rgba(47,128,237,0.16);
+  background: #f8fbff; color: var(--brand); border: 1px solid rgba(0, 113, 227,0.16);
 }
 .coupon-card button span { max-width: 160px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .empty-card {
@@ -307,8 +307,8 @@ function goReservePlans() {
   border-radius: 24px; padding: 48px 20px; color: var(--text-secondary);
 }
 .empty-card i { color: var(--gray-300); font-size: 34px; }
-.empty-card strong { color: var(--text); font-size: 17px; font-weight: 950; }
-.empty-card span { max-width: 320px; line-height: 1.55; font-size: 13px; font-weight: 750; }
+.empty-card strong { color: var(--text); font-size: 17px; font-weight: 680; }
+.empty-card span { max-width: 320px; line-height: 1.55; font-size: 13px; font-weight: 600; }
 
 @media (max-width: 560px) {
   .page { padding-top: 92px; }

@@ -100,7 +100,7 @@ const items = computed(() => [
   overflow: hidden;
   transition: transform var(--motion) var(--ease-out), box-shadow var(--motion), border-color var(--motion);
 }
-.value-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: rgba(47,128,237,0.18); }
+.value-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: rgba(0, 113, 227,0.18); }
 .value-icon {
   width: 72px; height: 72px;
   border-radius: 22px;
@@ -111,7 +111,7 @@ const items = computed(() => [
 }
 .value-card h3 {
   font-size: 30px;
-  font-weight: 900;
+  font-weight: 680;
   margin: 0 0 16px;
   letter-spacing: 0;
   line-height: 1.12;
@@ -119,14 +119,14 @@ const items = computed(() => [
 .value-card p {
   font-size: 21px;
   line-height: 1.55;
-  font-weight: 800;
+  font-weight: 640;
   color: var(--text-secondary);
   margin: 0;
 }
 .value-tag {
   display: inline-block;
   font-size: 12px;
-  font-weight: 900;
+  font-weight: 680;
   padding: 6px 12px;
   border-radius: var(--r-full);
   margin-top: 22px;

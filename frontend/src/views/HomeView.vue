@@ -278,7 +278,7 @@ onUnmounted(() => {
   display: block;
   color: var(--text-secondary);
   font-size: 12px;
-  font-weight: 820;
+  font-weight: 640;
   opacity: 0.72;
 }
 
@@ -290,7 +290,7 @@ onUnmounted(() => {
   color: var(--text);
   font-size: 18px;
   line-height: 1.14;
-  font-weight: 950;
+  font-weight: 680;
   letter-spacing: 0;
   white-space: nowrap;
 }
@@ -318,7 +318,7 @@ onUnmounted(() => {
   font-size: 13px;
   color: var(--text-secondary);
   margin: 22px 0 0;
-  font-weight: 750;
+  font-weight: 600;
 }
 
 .plans-note i {

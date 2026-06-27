@@ -345,7 +345,7 @@ function clearAddressError(key: string) {
 .addr-manager-head strong {
   display: block;
   font-size: 16px;
-  font-weight: 900;
+  font-weight: 680;
   color: #111827;
 }
 
@@ -365,7 +365,7 @@ function clearAddressError(key: string) {
   background: #eff6ff;
   color: #2563eb;
   font-size: 12px;
-  font-weight: 900;
+  font-weight: 680;
 }
 
 .addr-loading,
@@ -377,7 +377,7 @@ function clearAddressError(key: string) {
   color: #64748b;
   text-align: center;
   font-size: 13px;
-  font-weight: 800;
+  font-weight: 640;
 }
 
 .addr-card-list {
@@ -440,7 +440,7 @@ function clearAddressError(key: string) {
   color: #111827;
   font-size: 14px;
   line-height: 1.4;
-  font-weight: 900;
+  font-weight: 680;
 }
 
 .addr-card-main small,
@@ -467,7 +467,7 @@ function clearAddressError(key: string) {
   background: #ecfdf5;
   color: #16845b;
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 640;
 }
 
 .addr-delete-btn {
@@ -477,7 +477,7 @@ function clearAddressError(key: string) {
   background: #fef0f0;
   color: #f56c6c;
   font-size: 12px;
-  font-weight: 900;
+  font-weight: 680;
 }
 
 .addr-main {
@@ -514,7 +514,7 @@ function clearAddressError(key: string) {
   background: #eff6ff;
   color: #2563eb;
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 640;
 }
 
 .muted {
@@ -553,7 +553,7 @@ function clearAddressError(key: string) {
   gap: 6px;
   padding: 9px 8px;
   font-size: 13px;
-  font-weight: 800;
+  font-weight: 640;
   transition: background var(--motion-fast), border-color var(--motion-fast), color var(--motion-fast), transform var(--motion-fast) var(--ease-out);
 }
 
@@ -598,7 +598,7 @@ function clearAddressError(key: string) {
   border: 1px solid #e2e8f0;
   color: #475569;
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 640;
 }
 
 .default-toggle {
@@ -612,7 +612,7 @@ function clearAddressError(key: string) {
   background: #fff;
   color: #475569;
   font-size: 13px;
-  font-weight: 800;
+  font-weight: 640;
   transition: background var(--motion-fast), border-color var(--motion-fast), color var(--motion-fast), transform var(--motion-fast) var(--ease-out);
 }
 
@@ -653,7 +653,7 @@ function clearAddressError(key: string) {
   border-radius: 999px;
   padding: 12px 16px;
   font-size: 14px;
-  font-weight: 900;
+  font-weight: 680;
   transition: transform var(--motion-fast) var(--ease-out), background var(--motion-fast), box-shadow var(--motion-fast);
 }
 

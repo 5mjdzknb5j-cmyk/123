@@ -260,7 +260,7 @@ onMounted(() => {
 .day-card:hover,
 .day-card.active {
   transform: translateY(-1px);
-  border-color: rgba(47, 128, 237, 0.46);
+  border-color: rgba(0, 113, 227, 0.46);
   box-shadow: 0 16px 36px rgba(15, 23, 42, 0.08);
   background: linear-gradient(180deg, rgba(239, 246, 255, 0.95), #fff);
 }
@@ -268,7 +268,7 @@ onMounted(() => {
 .day-label {
   color: var(--brand);
   font-size: 13px;
-  font-weight: 900;
+  font-weight: 680;
 }
 
 .day-card strong {
@@ -283,7 +283,7 @@ onMounted(() => {
   gap: 5px;
   color: var(--text);
   font-size: 13px;
-  font-weight: 800;
+  font-weight: 640;
 }
 
 .day-card small {
@@ -305,7 +305,7 @@ onMounted(() => {
   flex-direction: column;
   justify-content: center;
   gap: 8px;
-  border: 1px solid rgba(47, 128, 237, 0.18);
+  border: 1px solid rgba(0, 113, 227, 0.18);
   border-radius: 16px;
   background: linear-gradient(135deg, rgba(239, 246, 255, 0.95), #fff);
   padding: 18px;
@@ -314,7 +314,7 @@ onMounted(() => {
 .prep-summary span {
   color: var(--text-secondary);
   font-size: 13px;
-  font-weight: 800;
+  font-weight: 640;
 }
 
 .prep-summary strong {
@@ -327,7 +327,7 @@ onMounted(() => {
   color: var(--text-secondary);
   font-style: normal;
   font-size: 13px;
-  font-weight: 800;
+  font-weight: 640;
 }
 
 .prep-metrics {
@@ -349,7 +349,7 @@ onMounted(() => {
   color: #6b7280;
   font-size: 12px;
   font-style: normal;
-  font-weight: 800;
+  font-weight: 640;
 }
 
 .metric-card strong {

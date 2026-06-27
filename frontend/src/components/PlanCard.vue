@@ -167,14 +167,14 @@ function money(value: number) {
   pointer-events: none;
 }
 .plan-card:hover {
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-md);
-  border-color: var(--plan-color, var(--brand));
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(0, 113, 227, 0.28);
 }
 .plan-card:focus-visible {
   outline: none;
   border-color: var(--plan-color, var(--brand));
-  box-shadow: 0 0 0 4px rgba(0,102,204,0.12), var(--shadow-md);
+  box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.18), var(--shadow-lg);
 }
 .plan-card:active { transform: translateY(-1px) scale(0.992); }
 
@@ -216,7 +216,7 @@ function money(value: number) {
   height: 34px;
   padding: 0 13px;
   font-size: 12px;
-  font-weight: 900;
+  font-weight: 680;
   letter-spacing: .08em;
   background: var(--c-plan-basic-bg);
   color: var(--c-plan-basic-dark);
@@ -239,7 +239,7 @@ function money(value: number) {
   border: 1px solid #e2dcff;
   color: #7c5cff;
   font-size: 13px;
-  font-weight: 800;
+  font-weight: 640;
 }
 .plan-top-badges {
   display: inline-flex;
@@ -258,7 +258,7 @@ function money(value: number) {
   border: 1px solid rgba(37, 99, 235, 0.16);
   color: var(--plan-color, var(--brand));
   font-size: 13px;
-  font-weight: 900;
+  font-weight: 680;
   box-shadow: 0 8px 18px rgba(15,23,42,0.04);
 }
 .plan-main {
@@ -281,7 +281,7 @@ function money(value: number) {
   box-shadow: var(--shadow-sm);
   color: var(--c-plan-basic);
   background: linear-gradient(180deg,#f4f9ff,#eaf4ff);
-  border: 1px solid rgba(47,128,237,0.18);
+  border: 1px solid rgba(0, 113, 227,0.18);
 }
 .plan-month .plan-icon {
   color: #b8872d;
@@ -291,7 +291,7 @@ function money(value: number) {
 .plan-name {
   font-size: 30px;
   line-height: 1.12;
-  font-weight: 900;
+  font-weight: 680;
   margin: 0;
   letter-spacing: 0;
 }
@@ -300,7 +300,7 @@ function money(value: number) {
   line-height: 1.45;
   color: var(--text-secondary);
   margin: 5px 0 0;
-  font-weight: 700;
+  font-weight: 450;
 }
 .price-box {
   display: grid;
@@ -319,7 +319,7 @@ function money(value: number) {
 }
 .plan-price-amount {
   font-size: 72px;
-  font-weight: 950;
+  font-weight: 680;
   letter-spacing: 0;
   line-height: .9;
   color: var(--plan-color);
@@ -327,7 +327,7 @@ function money(value: number) {
 .plan-price-currency {
   font-size: 27px;
   line-height: 1;
-  font-weight: 950;
+  font-weight: 680;
   margin-right: -2px;
   color: var(--plan-color);
   transform: translateY(-8px);
@@ -336,7 +336,7 @@ function money(value: number) {
   padding-bottom: 7px;
   font-size: 17px;
   color: var(--text-secondary);
-  font-weight: 750;
+  font-weight: 600;
 }
 .price-meta {
   display: flex;
@@ -344,7 +344,7 @@ function money(value: number) {
   gap: 8px;
   color: var(--text-secondary);
   font-size: 13px;
-  font-weight: 750;
+  font-weight: 600;
 }
 .original-price {
   color: var(--text-tertiary);
@@ -363,7 +363,7 @@ function money(value: number) {
   padding: 8px 12px;
   border-radius: var(--r-full);
   font-size: 14px;
-  font-weight: 850;
+  font-weight: 660;
 }
 .chip-blue { background: #eef6ff; border: 1px solid #d7e8ff; color: #185ecb; }
 .chip-green { background: #ecfdf5; border: 1px solid #ccefdc; color: #16a06b; }
@@ -395,7 +395,7 @@ function money(value: number) {
 }
 .feature-item:hover {
   transform: translateX(2px);
-  border-color: rgba(47,128,237,0.18);
+  border-color: rgba(0, 113, 227,0.18);
 }
 .feature-item > span {
   width: 36px;
@@ -408,7 +408,7 @@ function money(value: number) {
   display: block;
   font-size: 15px;
   line-height: 1.25;
-  font-weight: 850;
+  font-weight: 660;
 }
 .feature-item small {
   display: block;
@@ -440,18 +440,22 @@ function money(value: number) {
   min-height: 56px;
   margin-top: auto;
   padding: 15px 18px;
-  background: linear-gradient(135deg,#2586ff,#106ee8);
+  background: var(--grad-brand);
   color: #fff;
   border-radius: var(--r-full);
-  font-size: 18px;
-  font-weight: 900;
-  transition: background var(--motion-fast) var(--ease-out), transform var(--motion-fast), box-shadow var(--motion-fast);
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  box-shadow: var(--shadow-brand-sm);
+  transition: transform var(--motion-fast) var(--ease-spring), box-shadow var(--motion) var(--ease-out), filter var(--motion-fast);
   will-change: transform;
 }
 .plan-month .plan-cta {
-  background: linear-gradient(135deg,#1f2937,#111827);
+  background: linear-gradient(135deg,#2b2f3a,#14161c);
+  box-shadow: 0 8px 22px rgba(16, 24, 40, 0.22);
 }
-.plan-card:hover .plan-cta { transform: translateY(-1px); box-shadow: 0 10px 22px rgba(15, 23, 42, 0.12); }
+.plan-card:hover .plan-cta { transform: translateY(-1px); box-shadow: var(--shadow-brand); filter: saturate(1.05); }
+.plan-month:hover .plan-cta { box-shadow: 0 12px 30px rgba(16, 24, 40, 0.26); filter: none; }
 
 @media (max-width: 520px) {
   .plan-card { padding: 16px; border-radius: 22px; }

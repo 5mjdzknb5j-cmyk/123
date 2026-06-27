@@ -1314,7 +1314,7 @@ onMounted(async () => {
 .kpi-card:hover,
 .kpi-card.active {
   transform: translateY(-1px);
-  border-color: rgba(47, 128, 237, 0.36);
+  border-color: rgba(0, 113, 227, 0.36);
   box-shadow: 0 14px 32px rgba(15, 23, 42, 0.08);
 }
 
@@ -1356,7 +1356,7 @@ onMounted(async () => {
 .week-scope-bar > span {
   color: var(--text);
   font-size: 13px;
-  font-weight: 800;
+  font-weight: 640;
 }
 
 .week-scope-bar small {
@@ -1431,7 +1431,7 @@ onMounted(async () => {
 .customer-cell strong,
 .money-cell strong {
   color: var(--text);
-  font-weight: 900;
+  font-weight: 680;
 }
 
 .order-main span,
@@ -1456,7 +1456,7 @@ onMounted(async () => {
   background: #fef2f2;
   color: #dc2626;
   font-size: 12px;
-  font-weight: 850;
+  font-weight: 660;
 }
 
 :deep(.modern-refund-dialog .el-dialog) {
@@ -1518,7 +1518,7 @@ onMounted(async () => {
   margin: 18px 0 8px;
   color: var(--text);
   font-size: 24px;
-  font-weight: 950;
+  font-weight: 680;
   letter-spacing: 0;
 }
 
@@ -1550,7 +1550,7 @@ onMounted(async () => {
   display: block;
   color: #71717a;
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 640;
 }
 
 .refund-order-card strong {
@@ -1558,7 +1558,7 @@ onMounted(async () => {
   margin-top: 3px;
   color: #18181b;
   font-size: 14px;
-  font-weight: 900;
+  font-weight: 680;
 }
 
 .refund-label {
@@ -1578,7 +1578,7 @@ onMounted(async () => {
   border: 0;
   border-radius: 14px;
   font-size: 14px;
-  font-weight: 900;
+  font-weight: 680;
   cursor: pointer;
   transition: transform var(--motion-fast), box-shadow var(--motion-fast), background var(--motion-fast);
 }
@@ -1610,10 +1610,10 @@ onMounted(async () => {
   width: fit-content;
   padding: 3px 8px;
   border-radius: 999px;
-  background: rgba(47, 128, 237, 0.1);
+  background: rgba(0, 113, 227, 0.1);
   color: #2563eb;
   font-size: 12px;
-  font-weight: 850;
+  font-weight: 660;
   line-height: 1.2;
 }
 
@@ -1632,13 +1632,13 @@ onMounted(async () => {
 .cycle-cell strong {
   color: var(--text);
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 640;
 }
 
 .cycle-cell span {
   color: var(--text);
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 640;
 }
 
 .cycle-cell small {
@@ -1649,8 +1649,8 @@ onMounted(async () => {
 .manual-order-tip {
   margin-bottom: 16px;
   padding: 10px 12px;
-  border: 1px solid rgba(47, 128, 237, 0.16);
-  background: rgba(47, 128, 237, 0.06);
+  border: 1px solid rgba(0, 113, 227, 0.16);
+  background: rgba(0, 113, 227, 0.06);
   border-radius: 12px;
   color: #2563eb;
   font-size: 13px;
@@ -1677,7 +1677,7 @@ onMounted(async () => {
   color: #1d4ed8;
   padding: 7px 12px;
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 640;
   cursor: pointer;
   box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
   transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), background 0.2s ease, border-color 0.2s ease;
@@ -1714,7 +1714,7 @@ onMounted(async () => {
 .assist-title strong {
   color: #111827;
   font-size: 14px;
-  font-weight: 900;
+  font-weight: 680;
 }
 
 .assist-title span,
@@ -1775,7 +1775,7 @@ onMounted(async () => {
 .address-chip strong {
   color: #111827;
   font-size: 13px;
-  font-weight: 850;
+  font-weight: 660;
 }
 
 .address-chip span {
@@ -1790,14 +1790,14 @@ onMounted(async () => {
   color: #2563eb;
   font-size: 11px;
   font-style: normal;
-  font-weight: 900;
+  font-weight: 680;
 }
 
 .quick-actions button,
 .note-chip-list button {
   padding: 7px 11px;
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 640;
 }
 
 .note-chip-list {
@@ -1865,7 +1865,7 @@ onMounted(async () => {
   display: block;
   color: #64748b;
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 640;
 }
 
 .manual-summary-card strong {
@@ -1873,7 +1873,7 @@ onMounted(async () => {
   margin-top: 3px;
   color: #111827;
   font-size: 14px;
-  font-weight: 900;
+  font-weight: 680;
   line-height: 1.5;
 }
 
@@ -1882,7 +1882,7 @@ onMounted(async () => {
   padding: 4px 9px;
   border-radius: 999px;
   font-size: 12px;
-  font-weight: 850;
+  font-weight: 660;
 }
 
 .manual-check.warn {

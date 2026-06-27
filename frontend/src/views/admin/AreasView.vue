@@ -322,7 +322,7 @@ onUnmounted(stopAreaDrag)
 .area-rank {
   color: #94a3b8;
   font-size: 13px;
-  font-weight: 800;
+  font-weight: 640;
   font-variant-numeric: tabular-nums;
 }
 
@@ -336,7 +336,7 @@ onUnmounted(stopAreaDrag)
 .area-main strong {
   color: #111827;
   font-size: 15px;
-  font-weight: 800;
+  font-weight: 640;
 }
 
 .area-main span {

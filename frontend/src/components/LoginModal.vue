@@ -268,7 +268,7 @@ function has(m: string) { return enabledMethods.value.includes(m) }
   background: linear-gradient(135deg, #2586ff, #106ee8);
   color: #fff;
   font-size: 15px;
-  font-weight: 850;
+  font-weight: 660;
   box-shadow: 0 12px 24px rgba(22,119,255,0.18);
   transition: transform var(--motion-fast), box-shadow var(--motion-fast), opacity var(--motion-fast);
 }

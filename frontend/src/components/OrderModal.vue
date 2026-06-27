@@ -1386,7 +1386,7 @@ function fmtCycleDate(d: string) {
 }
 .selected-address-copy strong {
   font-size: 14px;
-  font-weight: 900;
+  font-weight: 680;
   color: var(--text);
 }
 .selected-address-copy span {
@@ -1394,7 +1394,7 @@ function fmtCycleDate(d: string) {
   text-overflow: ellipsis;
   white-space: nowrap;
   font-size: 13px;
-  font-weight: 750;
+  font-weight: 600;
   color: var(--text);
 }
 .selected-address-copy small,
@@ -1412,7 +1412,7 @@ function fmtCycleDate(d: string) {
   background: #fff;
   color: #6d28d9;
   font-size: 12px;
-  font-weight: 850;
+  font-weight: 660;
   cursor: pointer;
   transition: transform var(--motion-fast) var(--ease-out), border-color var(--motion-fast), background var(--motion-fast);
 }
@@ -1427,7 +1427,7 @@ function fmtCycleDate(d: string) {
   margin: 8px 2px 0;
   color: #b45309;
   font-size: 12px;
-  font-weight: 750;
+  font-weight: 600;
   line-height: 1.45;
 }
 .saved-address-chips {
@@ -1528,13 +1528,13 @@ function fmtCycleDate(d: string) {
   border: 1px solid var(--line);
   color: var(--text-secondary);
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 640;
   transition: background var(--motion-fast), border-color var(--motion-fast), color var(--motion-fast), transform var(--motion-fast) var(--ease-out);
 }
 
 .address-label-picker button.active {
   background: var(--brand-tint);
-  border-color: rgba(47,128,237,0.22);
+  border-color: rgba(0, 113, 227,0.22);
   color: var(--brand);
 }
 
@@ -1589,11 +1589,11 @@ function fmtCycleDate(d: string) {
 .confirm-total .lbl {
   font-size: 14px;
   color: var(--text-secondary);
-  font-weight: 800;
+  font-weight: 640;
 }
 .confirm-total .amt {
   font-size: 30px;
-  font-weight: 900;
+  font-weight: 680;
   letter-spacing: 0;
   color: var(--text);
 }
@@ -1625,7 +1625,7 @@ function fmtCycleDate(d: string) {
 }
 .discount-detail b {
   color: var(--text);
-  font-weight: 850;
+  font-weight: 660;
 }
 .discount-detail div:nth-child(2) b {
   color: #16a06b;
@@ -1637,7 +1637,7 @@ function fmtCycleDate(d: string) {
 .discount-detail div:last-child span,
 .discount-detail div:last-child b {
   color: var(--text);
-  font-weight: 900;
+  font-weight: 680;
 }
 
 /* Redeem */
@@ -1654,7 +1654,7 @@ function fmtCycleDate(d: string) {
 }
 .wallet-coupon-head strong {
   font-size: 15px;
-  font-weight: 850;
+  font-weight: 660;
   letter-spacing: 0;
   color: var(--text);
 }
@@ -1768,14 +1768,14 @@ function fmtCycleDate(d: string) {
   display: block;
   color: var(--brand);
   font-size: 12px;
-  font-weight: 850;
+  font-weight: 660;
   letter-spacing: 0;
 }
 .wallet-coupon strong {
   display: block;
   margin-top: 5px;
   font-size: 13px;
-  font-weight: 850;
+  font-weight: 660;
   letter-spacing: 0.01em;
 }
 .wallet-coupon small {
@@ -1850,12 +1850,12 @@ function fmtCycleDate(d: string) {
 .selected-coupon-copy span {
   color: var(--text-secondary);
   font-size: 12px;
-  font-weight: 750;
+  font-weight: 600;
 }
 .selected-coupon-copy strong {
   color: var(--text);
   font-size: 15px;
-  font-weight: 900;
+  font-weight: 680;
 }
 .selected-coupon-copy small {
   color: var(--text-secondary);
@@ -1872,7 +1872,7 @@ function fmtCycleDate(d: string) {
   border-radius: 999px;
   padding: 7px 10px;
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 640;
   cursor: pointer;
   transition: color 0.22s ease, border-color 0.22s ease, background 0.22s ease;
 }

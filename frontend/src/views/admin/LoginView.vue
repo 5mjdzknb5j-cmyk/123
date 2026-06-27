@@ -137,7 +137,7 @@ async function handleLogin() {
   text-align: center;
   margin: 0 0 8px;
   font-size: 26px;
-  font-weight: 760;
+  font-weight: 620;
   color: var(--text);
   letter-spacing: 0;
 }

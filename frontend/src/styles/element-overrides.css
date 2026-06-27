@@ -28,7 +28,7 @@
 .el-message .el-message__content {
   color: var(--text) !important;
   font-size: 15px !important;
-  font-weight: 800 !important;
+  font-weight: 600 !important;
   line-height: 1.35 !important;
 }
 
@@ -49,10 +49,10 @@
   height: 15px;
 }
 
-.el-message--success .el-message__icon { background: #34c759; }
-.el-message--warning .el-message__icon { background: #ff9f0a; }
-.el-message--error .el-message__icon { background: #ff3b30; }
-.el-message--info .el-message__icon { background: #2f80ed; }
+.el-message--success .el-message__icon { background: var(--c-success); }
+.el-message--warning .el-message__icon { background: var(--c-warning); }
+.el-message--error .el-message__icon { background: var(--c-danger); }
+.el-message--info .el-message__icon { background: var(--brand); }
 
 .el-message-fade-enter-from,
 .el-message-fade-leave-to {
@@ -100,15 +100,15 @@
 .el-message-box__title {
   color: var(--text) !important;
   font-size: 18px !important;
-  font-weight: 850 !important;
-  letter-spacing: 0 !important;
+  font-weight: 680 !important;
+  letter-spacing: -0.01em !important;
 }
 
 .el-message-box__content {
   padding: 10px 22px 18px !important;
   color: var(--text-secondary) !important;
   font-size: 15px !important;
-  font-weight: 700 !important;
+  font-weight: 450 !important;
   line-height: 1.55 !important;
 }
 
@@ -121,13 +121,15 @@
 
 .el-message-box__btns .el-button {
   width: 100%;
-  min-height: 42px;
+  min-height: 44px;
   border-radius: 999px !important;
-  font-weight: 800 !important;
+  font-weight: 600 !important;
 }
 
 .el-message-box__btns .el-button--primary {
   background: var(--brand) !important;
-  border-color: var(--brand) !important;
+  background-image: var(--grad-brand) !important;
+  border-color: transparent !important;
   color: #fff !important;
+  box-shadow: var(--shadow-brand-sm) !important;
 }

@@ -91,7 +91,7 @@ function widthFor(value: number) {
   display: block;
   color: var(--text);
   font-size: 13px;
-  font-weight: 850;
+  font-weight: 660;
 }
 
 .metric-row-head small {
@@ -105,7 +105,7 @@ function widthFor(value: number) {
 .metric-row-head strong {
   color: var(--text);
   font-size: 14px;
-  font-weight: 920;
+  font-weight: 680;
   white-space: nowrap;
 }
 
@@ -136,7 +136,7 @@ function widthFor(value: number) {
   margin: 0;
   color: var(--text-muted);
   font-size: 13px;
-  font-weight: 750;
+  font-weight: 600;
   border: 1px dashed rgba(148, 163, 184, 0.38);
   border-radius: 18px;
   background: rgba(248, 250, 252, 0.58);

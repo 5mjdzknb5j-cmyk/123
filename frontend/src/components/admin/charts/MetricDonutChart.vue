@@ -143,7 +143,7 @@ const segments = computed(() => {
 .donut-center strong {
   color: var(--text);
   font-size: 28px;
-  font-weight: 960;
+  font-weight: 680;
   line-height: 1;
 }
 
@@ -151,7 +151,7 @@ const segments = computed(() => {
   margin-top: 5px;
   color: var(--text-muted);
   font-size: 11px;
-  font-weight: 760;
+  font-weight: 620;
   white-space: nowrap;
 }
 
@@ -184,7 +184,7 @@ const segments = computed(() => {
   min-width: 0;
   color: var(--text-secondary);
   font-size: 12px;
-  font-weight: 760;
+  font-weight: 620;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -193,13 +193,13 @@ const segments = computed(() => {
 .legend-item strong {
   color: var(--text);
   font-size: 13px;
-  font-weight: 900;
+  font-weight: 680;
 }
 
 .legend-item small {
   color: var(--text-muted);
   font-size: 11px;
-  font-weight: 780;
+  font-weight: 620;
 }
 
 .donut-empty {
@@ -210,7 +210,7 @@ const segments = computed(() => {
   margin: 0;
   color: var(--text-muted);
   font-size: 13px;
-  font-weight: 750;
+  font-weight: 600;
   border: 1px dashed rgba(148, 163, 184, 0.38);
   border-radius: 18px;
   background: rgba(248, 250, 252, 0.58);

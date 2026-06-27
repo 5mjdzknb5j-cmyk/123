@@ -3,44 +3,44 @@
    ============================================================ */
 
 .admin-layout {
-  --brand: #2563eb;
-  --brand-dark: #1d4ed8;
-  --brand-light: #60a5fa;
-  --brand-tint: #eff6ff;
-  --line: rgba(15, 23, 42, 0.08);
-  --text: #111827;
-  --text-secondary: #4b5563;
-  --text-muted: #8a94a6;
+  --brand: #0071e3;
+  --brand-dark: #0058b9;
+  --brand-light: #5ea8ff;
+  --brand-tint: #eef5ff;
+  --line: rgba(15, 23, 42, 0.07);
+  --text: #14161c;
+  --text-secondary: #555a66;
+  --text-muted: #8a90a0;
   --admin-bg: #f6f7f9;
   --admin-surface: #ffffff;
   --admin-surface-soft: #fafbfc;
   --admin-surface-muted: #f3f4f6;
-  --admin-border: rgba(15, 23, 42, 0.08);
+  --admin-border: rgba(15, 23, 42, 0.07);
   --admin-border-strong: rgba(15, 23, 42, 0.12);
   --admin-shadow-xs: 0 1px 2px rgba(16, 24, 40, 0.04);
-  --admin-shadow-sm: 0 8px 24px rgba(16, 24, 40, 0.055);
-  --admin-focus: 0 0 0 4px rgba(37, 99, 235, 0.12);
+  --admin-shadow-sm: 0 2px 6px rgba(16, 24, 40, 0.04), 0 12px 30px rgba(16, 24, 40, 0.06);
+  --admin-focus: 0 0 0 4px rgba(0, 113, 227, 0.14);
 
   --el-color-primary: var(--brand);
-  --el-color-primary-light-3: #5b8def;
-  --el-color-primary-light-5: #8bb0f5;
-  --el-color-primary-light-7: #bfd3fb;
-  --el-color-primary-light-8: #d8e5fd;
-  --el-color-primary-light-9: #eff6ff;
+  --el-color-primary-light-3: #3f93ea;
+  --el-color-primary-light-5: #80b8f1;
+  --el-color-primary-light-7: #b3d4f7;
+  --el-color-primary-light-8: #cce2fa;
+  --el-color-primary-light-9: #eef5ff;
   --el-color-primary-dark-2: var(--brand-dark);
-  --el-color-success: #67c23a;
-  --el-color-success-light-9: #f0f9eb;
-  --el-color-warning: #e6a23c;
-  --el-color-warning-light-9: #fdf6ec;
-  --el-color-danger: #f56c6c;
-  --el-color-danger-light-9: #fef0f0;
-  --el-color-info: #909399;
+  --el-color-success: #34c759;
+  --el-color-success-light-9: #ebfbf0;
+  --el-color-warning: #ff9f0a;
+  --el-color-warning-light-9: #fff6e8;
+  --el-color-danger: #ff453a;
+  --el-color-danger-light-9: #fff0ef;
+  --el-color-info: #8a90a0;
   --el-color-info-light-9: #f4f4f5;
 
-  --admin-card-radius: 16px;
+  --admin-card-radius: 18px;
   --admin-control-radius: 12px;
-  --el-border-radius-base: 14px;
-  --el-border-radius-small: 10px;
+  --el-border-radius-base: 12px;
+  --el-border-radius-small: 9px;
   --el-border-radius-round: 999px;
 
   --el-box-shadow: var(--admin-shadow-sm);
@@ -85,7 +85,7 @@
 
 .admin-layout .el-card__header {
   border-bottom: 1px solid rgba(15, 23, 42, 0.07);
-  font-weight: 720;
+  font-weight: 620;
   color: var(--text);
   padding: 16px 18px;
 }
@@ -118,8 +118,9 @@
 
 .admin-layout .el-table th.el-table__cell {
   background: #f9fafb;
-  font-weight: 720;
+  font-weight: 600;
   font-size: 12px;
+  letter-spacing: 0.02em;
   color: #6b7280;
 }
 
@@ -143,9 +144,9 @@
 }
 
 .el-dialog {
-  border-radius: 18px !important;
+  border-radius: 22px !important;
   overflow: hidden;
-  box-shadow: 0 24px 80px rgba(16, 24, 40, 0.18) !important;
+  box-shadow: 0 32px 90px rgba(16, 24, 40, 0.20), 0 8px 24px rgba(16, 24, 40, 0.08) !important;
   transform-origin: 50% 20%;
 }
 
@@ -178,13 +179,13 @@
 
 .admin-layout .el-tag {
   border-radius: var(--r-full);
-  font-weight: 650;
+  font-weight: 550;
   border-width: 1px;
 }
 
 .admin-layout .el-button {
   border-radius: var(--admin-control-radius);
-  font-weight: 680;
+  font-weight: 560;
   transition:
     transform 180ms var(--ease-spring),
     box-shadow 180ms var(--ease-out),
@@ -199,7 +200,18 @@
 }
 
 .admin-layout .el-button:not(.is-disabled):active {
-  transform: translateY(0);
+  transform: translateY(0) scale(0.985);
+}
+
+.admin-layout .el-button--primary {
+  background: var(--brand);
+  background-image: var(--grad-brand);
+  border-color: transparent;
+}
+
+.admin-layout .el-button--primary:not(.is-disabled):hover {
+  box-shadow: var(--shadow-brand-sm);
+  filter: saturate(1.05);
 }
 
 .admin-layout .el-input__wrapper,
@@ -231,10 +243,10 @@
 .admin-layout .admin-page-title,
 .admin-layout h2 {
   font-size: 28px;
-  font-weight: 760;
+  font-weight: 640;
   color: var(--text);
   margin: 0 0 20px;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
 }
 
 .admin-layout .el-descriptions {

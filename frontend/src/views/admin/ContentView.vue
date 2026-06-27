@@ -178,14 +178,14 @@ onMounted(fetch)
   margin-bottom: 8px;
   color: var(--brand);
   font-size: 12px;
-  font-weight: 850;
+  font-weight: 660;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 .content-admin h2 {
   margin: 0 0 8px;
   font-size: 28px;
-  font-weight: 880;
+  font-weight: 660;
   letter-spacing: 0;
 }
 .hint {
@@ -224,7 +224,7 @@ onMounted(fetch)
 .field label {
   display: block;
   font-size: 14px;
-  font-weight: 820;
+  font-weight: 640;
   color: var(--text);
 }
 .key-hint {
@@ -239,17 +239,17 @@ onMounted(fetch)
   min-width: 156px;
   height: 42px;
   border-radius: 14px;
-  font-weight: 820;
+  font-weight: 640;
 }
 :deep(.el-tabs__nav-wrap::after) {
   height: 1px;
   background: var(--line);
 }
 :deep(.el-tabs__item) {
-  font-weight: 760;
+  font-weight: 620;
 }
 :deep(.el-tabs__item.is-active) {
-  font-weight: 880;
+  font-weight: 660;
 }
 
 @media (max-width: 760px) {

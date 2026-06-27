@@ -270,7 +270,7 @@ async function handleLogout() {
 
 .brand-name {
   font-size: 16px;
-  font-weight: 760;
+  font-weight: 620;
   color: var(--text);
   line-height: 1.3;
 }
@@ -292,7 +292,7 @@ async function handleLogout() {
   color: #475569;
   box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.08);
   font-size: 11px;
-  font-weight: 760;
+  font-weight: 620;
   line-height: 1;
   white-space: nowrap;
 }
@@ -330,7 +330,7 @@ async function handleLogout() {
 .admin-menu .el-menu-item.is-active {
   background: #eef4ff !important;
   color: var(--brand) !important;
-  font-weight: 760;
+  font-weight: 620;
   box-shadow: inset 0 0 0 1px rgba(37, 99, 235, 0.10);
 }
 
@@ -353,7 +353,7 @@ async function handleLogout() {
   background: #fef0f0;
   color: #f56c6c;
   font-size: 11px;
-  font-weight: 850;
+  font-weight: 660;
   line-height: 1;
   box-shadow: inset 0 0 0 1px rgba(245, 108, 108, 0.16);
 }
@@ -411,7 +411,7 @@ async function handleLogout() {
 
 .admin-mobile-topbar strong {
   font-size: 17px;
-  font-weight: 850;
+  font-weight: 660;
   color: var(--text);
 }
 

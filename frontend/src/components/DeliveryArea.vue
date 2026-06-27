@@ -134,7 +134,7 @@ watch(resultKey, async () => {
   border-radius: 22px;
   background: #fff;
   font-size: 24px;
-  font-weight: 900;
+  font-weight: 680;
   transition: border-color var(--motion-fast), box-shadow var(--motion-fast);
 }
 .suburb-check input:focus {
@@ -147,7 +147,7 @@ watch(resultKey, async () => {
   background: var(--brand);
   color: #fff;
   border-radius: 22px;
-  font-weight: 900;
+  font-weight: 680;
   font-size: 22px;
   transition: transform var(--motion-fast), box-shadow var(--motion-fast);
   border: none; cursor: pointer;
@@ -161,7 +161,7 @@ watch(resultKey, async () => {
   padding: 16px 20px;
   border-radius: 18px;
   font-size: 18px;
-  font-weight: 900;
+  font-weight: 680;
   display: flex; align-items: center; gap: 8px;
   animation: deliveryResultIn 760ms cubic-bezier(.22,1,.36,1) both;
   will-change: transform, opacity;
@@ -205,7 +205,7 @@ watch(resultKey, async () => {
   font-size: 13px;
   color: var(--text-secondary);
   margin-bottom: 10px;
-  font-weight: 760;
+  font-weight: 620;
 }
 .suburbs-list {
   display: flex; flex-wrap: wrap; gap: 6px;
@@ -216,7 +216,7 @@ watch(resultKey, async () => {
   border: 1px solid var(--gray-200);
   border-radius: var(--r-full);
   font-size: 15px;
-  font-weight: 800;
+  font-weight: 640;
   color: var(--text-secondary);
   transition:
     transform 420ms cubic-bezier(.22,1,.36,1),
@@ -366,14 +366,14 @@ watch(resultKey, async () => {
 .delivery-points strong {
   display: block;
   font-size: 23px;
-  font-weight: 920;
+  font-weight: 680;
   color: var(--text);
 }
 .delivery-points > div > span:not(.point-symbol) {
   display: block;
   margin-top: 8px;
   font-size: 17px;
-  font-weight: 760;
+  font-weight: 620;
   color: var(--text-secondary);
 }
 
