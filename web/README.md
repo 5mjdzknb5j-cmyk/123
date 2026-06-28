@@ -1,8 +1,9 @@
 # 饭到 FANDAO — 悉尼工作日家常餐订阅
 
 一个全新、独立的前端站点（**与仓库里旧的 `frontend/` 项目无任何代码关联**，从零编写）。
-设计方向：**Awwwards 获奖美食风**——杂志编辑式排版、暖调纸感色板、衬线大标题、滚动揭示动效。
-移动端优先，**完全不依赖任何食物照片**（全部用字体排版 / 色彩 / SVG / emoji 营造氛围，永不裂图）。
+设计方向：**亮粉现代点餐 App 风**——干净白卡、玫粉主色、Poppins 圆润字体、食物卡片（emoji 缩略图 + 评分 + 加购）、App 式浏览界面。
+订阅 / 结算流程借鉴 Paddle Next.js starter（分层定价 + 周/月切换 + 最受欢迎高亮 + 结算浮层 + PayPal）。
+移动端优先，**完全不依赖任何食物照片**（全部用 emoji / 色彩 / SVG 代替图片，永不裂图）。
 
 ## 它是什么
 
@@ -16,7 +17,7 @@
 ## 技术
 
 纯静态：`index.html` + `assets/css/styles.css` + `assets/js/app.js`，无构建步骤、无框架、无依赖。
-字体走 Google Fonts（Fraunces + Inter + 思源宋体 Noto Serif SC，并优先使用系统衬线 Songti SC / SimSun）。
+字体走 Google Fonts（Poppins），中文回退系统 PingFang SC / 微软雅黑。
 
 ## 本地预览
 
@@ -28,9 +29,9 @@ python3 -m http.server 4173
 
 ## 设计要点
 
-- 色板：暖米白 `#F2EBDF` · espresso 近黑 `#221C16` · 辣椒红 `#CB4A2C` · 香草绿 / 琥珀点缀
-- 中文大标题用衬线（编辑杂志感），数字 / 标签用等宽，正文用 Inter
-- 顶部 marquee 跑马灯、超大序号、留白、拉幕式文字揭示
-- 已适配 `prefers-reduced-motion`，移动端无横向溢出
+- 色板：玫粉 `#ED2B5E` · 近黑 `#1F1A2C` · 柔粉底 `#FFF1F5` · 评分金 `#FFB400` · 素菜绿 `#18B888`
+- 食物卡片：emoji 缩略图（粉色渐变底）+ 菜名 + 评分/描述 + 加购按钮
+- Hero 内嵌 App 点餐界面卡（问候 + 搜索 + 分类 chips + 热门食物 + 底部导航 FAB）
+- 已适配 `prefers-reduced-motion`，移动端 390px 无横向溢出
 
 > 演示性质：登录与支付均为前端模拟，未接后端；可后续对接真实鉴权与支付。
