@@ -132,27 +132,26 @@
   function renderMenu(day) {
     const m = MENU[day];
     const rice = ['🍚', '丝苗白米饭', '当天现煮'];
-    const col = (tag, cls, when, dishes, kcal) => {
-      const rows = dishes.concat([rice]).map((d, i) => `
-        <div class="mrow">
-          <span class="mrow__no">0${i + 1}</span>
-          <span class="mrow__name">${d[1]}<b>${d[2]}</b></span>
-          <span class="mrow__emoji">${d[0]}</span>
-        </div>`).join('');
-      return `
-        <article class="mcol mcol--${cls}">
-          <div class="mcol__head">
-            <span><span class="mcol__tag">${tag}</span><br><span class="mcol__when">${DAY_NAMES[day]} · ${when}</span></span>
-            <span class="mcol__kcal">${kcal}</span>
-          </div>
-          ${rows}
-        </article>`;
-    };
-    menuPanel.innerHTML = `<div class="mday">
-      ${col('今晚 · DINNER', 'dinner', '当晚晚餐', m.dinner, '约 720 kcal')}
-      ${col('明天 · LUNCH', 'lunch', '隔天午饭', m.lunch, '约 680 kcal')}
+    const fcard = (d, tag, tcls) => `
+      <article class="fcard">
+        <div class="fcard__thumb">${d[0]}<span class="fcard__tag ${tcls}">${tag}</span></div>
+        <h4 class="fcard__name">${d[1]}</h4>
+        <div class="fcard__meta">${d[2]}</div>
+      </article>`;
+    const group = (tag, cls, dishes, kcal) => `
+      <div class="mgroup">
+        <div class="mgroup__head"><span class="mtag mtag--${cls}">${tag}</span><span class="mgroup__kcal">${kcal}</span></div>
+        <div class="fgrid fgrid--menu">
+          ${fcard(dishes[0], '荤', 't-meat')}
+          ${fcard(dishes[1], '素', 't-veg')}
+          ${fcard(rice, '主食', 't-rice')}
+        </div>
+      </div>`;
+    menuPanel.innerHTML = `<div class="menu__day">
+      ${group('🌙 今晚 · 晚餐', 'dinner', m.dinner, '约 720 kcal')}
+      ${group('☀️ 明天 · 午饭', 'lunch', m.lunch, '约 680 kcal')}
     </div>
-    <div class="menu__foot"><button class="btn btn--line" data-order="weekly">按这周菜单订一周</button></div>`;
+    <div class="menu__foot"><button class="btn btn--primary" data-order="weekly">按这周菜单订一周</button></div>`;
     bindOrderTriggers(menuPanel);
   }
   $$('.mtab').forEach(tab => {
